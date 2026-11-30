@@ -1,126 +1,115 @@
 # Exercise 7. Choosing a Method Deliberately
 
-## Given Systems
+## Question
 
-We are asked to choose the most suitable method for three different situations.
+Do not solve all of the following systems completely. For each situation, choose the method that best uses its structure and justify your choice.
 
-### Case 1
+### 1. One system with a triangular coefficient matrix
 
-A system with a triangular coefficient matrix:
-
-$$
+\[
 \begin{cases}
-2x-y=3\\
-4y=8
+2x-y=3,\\
+4y=8.
 \end{cases}
-$$
+\]
 
-### Case 2
+### 2. Three systems with the same invertible matrix
 
-Three systems of the form:
+Three systems \(Ax=b_i\) with the same invertible matrix \(A\), when \(A^{-1}\) is already known.
 
-$$
-Ax=b_i
-$$
+### 3. One 3 × 3 system
 
-They have the same invertible matrix $A$, and $A^{-1}$ is already known.
+One \(3 \times 3\) system for which the inverse matrix is not given and the goal is only to find one solution vector.
 
-### Case 3
+For case 1, carry out the chosen method completely. For cases 2 and 3, describe the plan and indicate which part of the computation would be reusable or unnecessary.
 
-A $3\times3$ system where the inverse matrix is not given, and the goal is to find only one solution vector.
+Do not judge a method by its name alone. Refer to the number of right-hand sides and the structure of the matrix.
 
 ## Solution
 
-### Case 1: Triangular System
+### 1. Triangular coefficient matrix – Back substitution
 
-For this system, I choose back substitution because the second equation contains only one unknown.
+The given system is:
 
-First, I solve the second equation:
+\[
+\begin{cases}
+2x-y=3,\\
+4y=8.
+\end{cases}
+\]
 
-$$
+The coefficient matrix is upper triangular. Therefore, back substitution is the best method because we can start with the last equation and find the variables step by step.
+
+First, solve the second equation:
+
+\[
 4y=8
-$$
+\]
 
-$$
+\[
 y=2
-$$
+\]
 
-Now I substitute this value into the first equation:
+Now substitute \(y=2\) into the first equation:
 
-$$
-2x-y=3
-$$
-
-$$
+\[
 2x-2=3
-$$
+\]
 
-$$
+\[
 2x=5
-$$
+\]
 
-$$
+\[
 x=\frac{5}{2}
-$$
+\]
 
-Therefore, the solution is:
+The final solution is:
 
-$$
+\[
 \boxed{x=\frac{5}{2},\quad y=2}
-$$
+\]
 
-Back substitution is a good choice here because the system is already in triangular form. There is no need for extra elimination steps.
+### 2. Three systems with the same invertible matrix – Reusing the inverse
 
-### Case 2: Three Systems with the Same Matrix
+We have three systems:
 
-In this case, I would use the inverse matrix that is already given.
+\[
+Ax_1=b_1,\quad Ax_2=b_2,\quad Ax_3=b_3
+\]
 
-For each system, the solution is:
+The coefficient matrix \(A\) is the same and its inverse \(A^{-1}\) is already known.
 
-$$
-x_i=A^{-1}b_i
-$$
+We can find each solution using:
 
-Since the matrix $A$ is the same for all three systems, I only need to calculate or use $A^{-1}$ once.
-
-Then I multiply it by each right-hand side vector:
-
-$$
+\[
 x_1=A^{-1}b_1
-$$
+\]
 
-$$
+\[
 x_2=A^{-1}b_2
-$$
+\]
 
-$$
+\[
 x_3=A^{-1}b_3
-$$
+\]
 
-This saves time because I do not need to find the inverse again for every system.
+The same inverse matrix can be reused for all three systems. We only need to multiply it by each right-hand side vector.
 
-### Case 3: One 3×3 System
+There is no need to calculate \(A^{-1}\) again. This saves time because the coefficient matrix does not change.
 
-For this case, I would choose Gaussian elimination.
+### 3. One 3 × 3 system – Gaussian elimination
 
-The inverse matrix is not given, and I only need one solution vector. Finding the whole inverse matrix would require extra calculations that are not necessary.
+In this case, the inverse matrix is not given, and we only need one solution vector.
 
-I would write the system as an augmented matrix:
+I would choose Gaussian elimination because it directly finds the solution using row operations on the augmented matrix.
 
-$$
-[A\mid b]
-$$
+Calculating the inverse matrix first would require extra work. Since we only need one solution vector, finding the inverse is unnecessary.
 
-Then I would use row operations to get an upper triangular form and find the unknowns using back substitution.
+### Conclusion
 
-This method is more direct because I only need one solution.
+The best method depends on the structure of the matrix and the number of right-hand sides.
 
-## Conclusion
-
-The best method depends on the structure of the problem:
-
-- For Case 1, back substitution is the easiest method.
-- For Case 2, I reuse the known inverse matrix for all three systems.
-- For Case 3, Gaussian elimination is more useful than calculating the full inverse.
-
-Each method is chosen to avoid unnecessary calculations.
+- Case 1: Back substitution is suitable because the coefficient matrix is upper triangular.
+- Case 2: The known inverse matrix can be reused for all three right-hand sides.
+- Case 3: Gaussian elimination is more direct because only one solution vector is needed.

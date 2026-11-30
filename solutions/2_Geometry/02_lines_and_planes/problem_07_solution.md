@@ -1,24 +1,26 @@
 # Exercise 7. A Line Relative to a Plane
 
-## Given
+## Question
 
-We are given a line:
+For the line:
 
 $$
 L:(x,y,z)=(1,1,0)+t(1,-1,0)
 $$
 
-And a plane:
+and the plane:
 
 $$
 \Pi:x+y+z=2
 $$
 
-We need to determine the position of the line relative to the plane.
+Determine whether the line intersects the plane at one point, is parallel to it, or lies in it.
+
+Explain the role of the dot product of the direction vector and the normal vector.
 
 ## Solution
 
-### 1. Finding the Direction and Normal Vectors
+### 1. Finding the direction and normal vectors
 
 The direction vector of the line is:
 
@@ -32,9 +34,9 @@ $$
 n=(1,1,1)
 $$
 
-### 2. Calculating the Dot Product
+### 2. Calculating the dot product
 
-I calculate:
+We calculate:
 
 $$
 v\cdot n=1(1)+(-1)(1)+0(1)
@@ -48,38 +50,34 @@ $$
 \boxed{v\cdot n=0}
 $$
 
-This means that the direction vector is perpendicular to the normal vector.
+Since the dot product is zero, the direction vector is parallel to the plane.
 
-Therefore, the line is parallel to the plane or lies in it.
+Therefore, the line either lies in the plane or is parallel without belonging to it.
 
-### 3. Checking a Point on the Line
+### 3. Checking the point on the line
 
-A point on the line is:
+The line starts at:
 
 $$
 P=(1,1,0)
 $$
 
-I substitute it into the plane equation:
+Substitute this point into the plane equation:
 
 $$
 1+1+0=2
 $$
 
-The equation is correct.
+The point satisfies the plane equation.
 
-Therefore, the point lies in the plane.
-
-### 4. Final Decision
-
-The direction vector is parallel to the plane, and one point of the line belongs to the plane.
-
-Therefore, the whole line lies in the plane.
-
-## Conclusion
-
-The line lies in the plane.
+Therefore, the line lies in the plane.
 
 $$
-\boxed{L\subset\Pi}
+\boxed{\text{The line is contained in the plane.}}
 $$
+
+### 4. Explaining the dot product
+
+The dot product tells us the relationship between the line's direction and the plane's normal vector.
+
+If the dot product is zero, the line is parallel to the plane. We then check one point to decide whether the line is contained in the plane or is separate from it.

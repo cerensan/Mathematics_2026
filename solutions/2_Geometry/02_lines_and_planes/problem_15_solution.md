@@ -1,78 +1,92 @@
 # Exercise 15. Complete Classification of a Line Relative to a Plane
 
-## Given
+## Question
 
-The line is:
-
-$$
-L:p+tv
-$$
-
-The plane is:
+Let:
 
 $$
-\Pi:n\cdot x=d
+L:p+tv,\qquad \Pi:n\cdot x=d
 $$
 
-We need to describe the three possible cases.
+State the conditions distinguishing the three cases:
+
+1. One intersection point.
+2. Parallel with no common points.
+3. The line contained in the plane.
+
+Then illustrate each case with your own simple numerical example.
 
 ## Solution
 
-I substitute the line into the plane equation:
+### 1. Case 1: One intersection point
+
+If:
+
+$$
+n\cdot v\neq0
+$$
+
+the line is not parallel to the plane and intersects it at exactly one point.
+
+To find the intersection parameter, substitute the line into the plane equation:
 
 $$
 n\cdot(p+tv)=d
 $$
 
-Using the dot product:
+Expand:
 
 $$
 n\cdot p+t(n\cdot v)=d
 $$
 
-### 1. One Intersection Point
-
-If:
+Therefore:
 
 $$
-n\cdot v\neq 0
+\boxed{t=\frac{d-n\cdot p}{n\cdot v}}
 $$
-
-There is one solution for t:
-
-$$
-t=\frac{d-n\cdot p}{n\cdot v}
-$$
-
-This means the line intersects the plane at one point.
 
 Example:
 
-The plane is:
+Consider the plane:
 
 $$
-x+y+z=3
+x+y+z=1
 $$
 
-The line is:
+and the line:
 
 $$
 (x,y,z)=(0,0,0)+t(1,0,0)
 $$
 
-Substituting into the plane:
+The normal vector is n = (1, 1, 1).
+
+Calculate the dot product:
 
 $$
-t=3
+n\cdot v=1
+$$
+
+Since it is not zero, the line intersects the plane.
+
+Substitute into the plane equation:
+
+$$
+t+0+0=1
+$$
+
+$$
+t=1
 $$
 
 The intersection point is:
 
 $$
-\boxed{(3,0,0)}
+\boxed{(1,0,0)}
 $$
 
-### 2. Parallel with No Common Points
+### 2. Case 2: Parallel with no common points
 
 If:
 
@@ -80,35 +94,61 @@ $$
 n\cdot v=0
 $$
 
-and
+and:
 
 $$
 n\cdot p\neq d
 $$
 
-The line is parallel to the plane but does not lie in it.
+the direction vector is parallel to the plane, but the starting point does not belong to the plane.
+
+Therefore, the line is parallel to the plane and has no common points with it.
 
 Example:
 
-The plane is:
+Consider the plane:
 
 $$
 z=0
 $$
 
-The line is:
+and the line:
 
 $$
-(x,y,z)=(0,0,1)+t(1,2,0)
+(x,y,z)=(0,0,1)+t(1,0,0)
 $$
 
-The z-coordinate is always 1.
+Here:
 
-Therefore, the line never reaches the plane.
+$$
+n=(0,0,1)
+$$
+
+$$
+v=(1,0,0)
+$$
+
+Calculate:
+
+$$
+n\cdot v=0
+$$
+
+Also:
+
+$$
+n\cdot p=1\neq0
+$$
+
+Therefore:
+
+$$
+\boxed{\text{The line is parallel to the plane.}}
+$$
 
 There are no common points.
 
-### 3. The Line Lies in the Plane
+### 3. Case 3: The line is contained in the plane
 
 If:
 
@@ -116,40 +156,64 @@ $$
 n\cdot v=0
 $$
 
-and
+and:
 
 $$
 n\cdot p=d
 $$
 
-The line is completely inside the plane.
+the direction vector is parallel to the plane and the starting point lies in the plane.
+
+Therefore, the entire line is contained in the plane.
 
 Example:
 
-The plane is:
+Consider the plane:
 
 $$
 z=0
 $$
 
-The line is:
+and the line:
 
 $$
-(x,y,z)=(1,2,0)+t(2,1,0)
+(x,y,z)=(1,2,0)+t(1,0,0)
 $$
 
-The z-coordinate is always 0.
+Here:
 
-Both the starting point and the direction keep the line in the plane.
+$$
+n=(0,0,1)
+$$
 
-Therefore, the whole line lies in the plane.
+$$
+v=(1,0,0)
+$$
 
-## Conclusion
+Calculate:
 
-There are three possible cases:
+$$
+n\cdot v=0
+$$
 
-1. If n·v is not zero, there is one intersection point.
-2. If n·v is zero and n·p is not equal to d, the line is parallel to the plane with no common points.
-3. If n·v is zero and n·p equals d, the line lies in the plane.
+And:
 
-These conditions help us understand the position of a line relative to a plane without solving unnecessary equations.
+$$
+n\cdot p=0=d
+$$
+
+Therefore:
+
+$$
+\boxed{\text{The line is contained in the plane.}}
+$$
+
+### 4. Conclusion
+
+The dot product between the normal vector and the direction vector helps us classify the position of a line relative to a plane.
+
+- If n · v is not zero, there is exactly one intersection point.
+- If n · v = 0 and n · p is not equal to d, the line is parallel to the plane without common points.
+- If n · v = 0 and n · p = d, the entire line lies in the plane.
+
+These three conditions describe all possible positions of a line relative to a plane.

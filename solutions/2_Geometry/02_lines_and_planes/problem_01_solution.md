@@ -1,66 +1,64 @@
 # Exercise 1. Line Through Two Points
 
-## Given
+## Question
 
-We are given two points:
+Find the equation of the line through A = (1, 2) and B = (4, -1) in parametric and general form.
 
-$$
-A=(1,2), \quad B=(4,-1)
-$$
-
-We need to find the parametric and general form of the line.
+Identify a direction vector and an example of a normal vector. Check that both points satisfy the equation you obtain.
 
 ## Solution
 
-### 1. Finding the Direction Vector
+### 1. Finding the direction vector
 
-I subtract point A from point B:
-
-$$
-v=B-A
-$$
+The direction vector is found by subtracting A from B.
 
 $$
-v=(4-1,-1-2)
+d=B-A
 $$
 
 $$
-\boxed{v=(3,-3)}
+d=(4-1,-1-2)
 $$
 
-### 2. Parametric Form
-
-The parametric form is:
-
 $$
-(x,y)=A+tv
+\boxed{d=(3,-3)}
 $$
 
-Substituting the values:
+We can also use the simpler direction vector (1, -1).
+
+### 2. Parametric equation
+
+Using point A and direction vector d = (1, -1):
 
 $$
-(x,y)=(1,2)+t(3,-3)
+(x,y)=(1,2)+t(1,-1)
 $$
 
 Therefore:
 
 $$
-\boxed{x=1+3t}
+\boxed{
+\begin{cases}
+x=1+t\\
+y=2-t
+\end{cases}}
 $$
 
-$$
-\boxed{y=2-3t}
-$$
+### 3. Finding a normal vector
 
-### 3. General Form
+A normal vector must be perpendicular to the direction vector.
 
-The direction vector is (3,-3). A normal vector is:
+We can choose n = (1, 1), because:
 
 $$
-n=(1,1)
+(1,-1)\cdot(1,1)=1-1=0
 $$
 
-Using point A:
+So n = (1, 1) is a normal vector.
+
+### 4. General equation
+
+Using the normal vector and point A:
 
 $$
 1(x-1)+1(y-2)=0
@@ -70,15 +68,15 @@ $$
 \boxed{x+y-3=0}
 $$
 
-### 4. Checking Both Points
+### 5. Checking both points
 
-For A=(1,2):
+For A = (1, 2):
 
 $$
 1+2-3=0
 $$
 
-For B=(4,-1):
+For B = (4, -1):
 
 $$
 4-1-3=0
@@ -86,19 +84,11 @@ $$
 
 Both points satisfy the equation.
 
-## Conclusion
-
-The direction vector is (3,-3).
-
-The normal vector is (1,1).
-
-The parametric form is:
+Therefore, the final equations are:
 
 $$
-(x,y)=(1,2)+t(3,-3)
+\boxed{x=1+t,\quad y=2-t}
 $$
-
-The general form is:
 
 $$
 \boxed{x+y-3=0}

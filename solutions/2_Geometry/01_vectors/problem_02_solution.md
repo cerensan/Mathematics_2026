@@ -1,24 +1,19 @@
 # Exercise 2. Distance as the Length of a Vector
 
-## Given Points
+## Question
 
-We are given two points:
+The points are A = (1, 2, 3) and B = (4, -2, 6).
 
-$$
-A=(1,2,3)
-$$
-
-$$
-B=(4,-2,6)
-$$
-
-We need to find the vector from A to B, calculate its length, and compare it with the distance formula.
+1. Construct the vector AB.
+2. Compute its length.
+3. Compute the distance between the points using the coordinate formula.
+4. Explain why both calculations give the same result.
 
 ## Solution
 
-### 1. Construct the Vector AB
+### 1. Constructing the vector AB
 
-To find the vector from A to B, I subtract the coordinates of A from B:
+To find the vector from A to B, subtract the coordinates of A from B.
 
 $$
 \overrightarrow{AB}=B-A
@@ -28,15 +23,13 @@ $$
 =(4-1,-2-2,6-3)
 $$
 
-Therefore:
-
 $$
 \boxed{\overrightarrow{AB}=(3,-4,3)}
 $$
 
-### 2. Calculate Its Length
+### 2. Computing the length of the vector
 
-I use the vector length formula:
+We use the length formula:
 
 $$
 |\overrightarrow{AB}|=
@@ -51,17 +44,13 @@ $$
 \boxed{|\overrightarrow{AB}|=\sqrt{34}}
 $$
 
-### 3. Calculate the Distance Between the Points
+### 3. Computing the distance between the points
 
-Now I use the coordinate distance formula:
+Using the coordinate distance formula:
 
 $$
 d(A,B)=
 \sqrt{(4-1)^2+(-2-2)^2+(6-3)^2}
-$$
-
-$$
-=\sqrt{3^2+(-4)^2+3^2}
 $$
 
 $$
@@ -72,28 +61,14 @@ $$
 \boxed{d(A,B)=\sqrt{34}}
 $$
 
-### 4. Compare the Results
+### 4. Explaining why both results are the same
 
-Both calculations give the same result:
+Both calculations give the same result because the vector AB describes the change in coordinates from point A to point B.
 
-$$
-|\overrightarrow{AB}|=d(A,B)=\sqrt{34}
-$$
+The distance formula uses the same coordinate differences to calculate the straight-line distance between the two points.
 
-This happens because the distance between two points is the length of the vector connecting them.
-
-## Conclusion
-
-The vector from A to B is:
+Therefore, the distance between two points is equal to the length of the vector connecting them.
 
 $$
-\boxed{(3,-4,3)}
+\boxed{d(A,B)=|\overrightarrow{AB}|=\sqrt{34}}
 $$
-
-The distance between the points is:
-
-$$
-\boxed{\sqrt{34}}
-$$
-
-Both methods give the same answer because they use the same coordinate differences.

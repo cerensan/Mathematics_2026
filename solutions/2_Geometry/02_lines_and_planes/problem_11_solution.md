@@ -1,76 +1,87 @@
 # Exercise 11. Plane Containing a Line and a Point
 
-## Given
+## Question
 
-The line is:
+Find the equation of the plane containing the line:
 
 $$
 (x,y,z)=(1,0,2)+t(1,1,-1)
 $$
 
-The point is:
+and the point P = (0, 2, 1).
 
-$$
-P=(0,2,1)
-$$
-
-We need to find the plane containing the line and the point.
+Check that both the entire line and the given point lie in the plane you obtain.
 
 ## Solution
 
-### 1. Finding Two Direction Vectors
+### 1. Finding two direction vectors in the plane
 
-A point on the line is:
+The line passes through:
 
 $$
 A=(1,0,2)
 $$
 
-The direction vector of the line is:
+Its direction vector is:
 
 $$
-v=(1,1,-1)
+v_1=(1,1,-1)
 $$
 
-I find another vector from A to P:
+Now construct a second vector using point P:
 
 $$
-w=P-A
-$$
-
-$$
-w=(0-1,2-0,1-2)
+v_2=P-A
 $$
 
 $$
-w=(-1,2,-1)
-$$
-
-### 2. Finding the Normal Vector
-
-I use the cross product:
-
-$$
-n=v\times w
+=(0-1,2-0,1-2)
 $$
 
 $$
-n=(1,1,-1)\times(-1,2,-1)
+\boxed{v_2=(-1,2,-1)}
 $$
+
+These two vectors are not scalar multiples, so they determine a plane.
+
+### 2. Finding the normal vector
+
+We use the cross product:
+
+$$
+n=v_1\times v_2
+$$
+
+$$
+=
+\begin{vmatrix}
+i&j&k\\
+1&1&-1\\
+-1&2&-1
+\end{vmatrix}
+$$
+
+$$
+=(1,2,3)
+$$
+
+Therefore:
 
 $$
 \boxed{n=(1,2,3)}
 $$
 
-### 3. Finding the Plane Equation
+### 3. Finding the plane equation
 
-I use the point A and the normal vector:
+The plane passes through A = (1, 0, 2).
+
+Using the normal vector:
 
 $$
 1(x-1)+2(y-0)+3(z-2)=0
 $$
 
-Simplifying:
+Expand:
 
 $$
 x-1+2y+3z-6=0
@@ -79,47 +90,55 @@ $$
 Therefore:
 
 $$
-\boxed{x+2y+3z=7}
+\boxed{x+2y+3z-7=0}
 $$
 
-### 4. Checking the Line
+### 4. Checking the entire line
 
-I substitute the line coordinates:
+The line is:
 
 $$
 x=1+t,\quad y=t,\quad z=2-t
 $$
 
+Substitute into the plane equation:
+
 $$
-(1+t)+2t+3(2-t)=7
+(1+t)+2t+3(2-t)-7=0
 $$
 
 $$
-7=7
-$$
-
-The whole line lies in the plane.
-
-### 5. Checking the Point
-
-I substitute P=(0,2,1):
-
-$$
-0+2(2)+3(1)=7
+1+t+2t+6-3t-7=0
 $$
 
 $$
-7=7
+0=0
+$$
+
+The equation is satisfied for every value of t.
+
+Therefore, the entire line lies in the plane.
+
+### 5. Checking the point P
+
+Substitute P = (0, 2, 1):
+
+$$
+0+2(2)+3(1)-7=0
+$$
+
+$$
+0+4+3-7=0
+$$
+
+$$
+\boxed{0=0}
 $$
 
 The point also lies in the plane.
 
-## Conclusion
-
-The plane equation is:
+Therefore, the plane contains both the entire line and point P.
 
 $$
-\boxed{x+2y+3z=7}
+\boxed{x+2y+3z-7=0}
 $$
-
-Both the line and the given point lie in this plane.

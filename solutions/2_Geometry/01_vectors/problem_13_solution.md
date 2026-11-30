@@ -1,54 +1,57 @@
 # Exercise 13. Do Four Points Lie in One Plane?
 
-## Given Points
+## Question
 
-We are given four points:
-
-$$
-A=(0,0,0)
-$$
+Given four points:
 
 $$
-B=(1,2,0)
+A=(0,0,0),\quad B=(1,2,0)
 $$
 
 $$
-C=(0,1,1)
+C=(0,1,1),\quad D=(2,5,1)
 $$
 
-$$
-D=(2,5,1)
-$$
-
-We need to check if all four points lie in the same plane.
+1. Construct the vectors AB and AC.
+2. Find the normal vector n = AB × AC.
+3. Construct AD and check whether AD · n = 0.
+4. Based on this result, decide whether D lies in the plane determined by A, B, and C, and justify the criterion.
 
 ## Solution
 
-### 1. Constructing AB and AC
+### 1. Constructing the vectors AB and AC
 
-First, I calculate AB:
+First, calculate the vector AB:
 
 $$
 \overrightarrow{AB}=B-A
 $$
 
 $$
-=(1,2,0)
+=(1-0,2-0,0-0)
 $$
 
-Now I calculate AC:
+$$
+\boxed{\overrightarrow{AB}=(1,2,0)}
+$$
+
+Now calculate AC:
 
 $$
 \overrightarrow{AC}=C-A
 $$
 
 $$
-=(0,1,1)
+=(0-0,1-0,1-0)
 $$
 
-### 2. Finding the Normal Vector
+$$
+\boxed{\overrightarrow{AC}=(0,1,1)}
+$$
 
-I calculate the cross product:
+### 2. Finding the normal vector
+
+We calculate the cross product of AB and AC.
 
 $$
 n=\overrightarrow{AB}\times\overrightarrow{AC}
@@ -63,36 +66,41 @@ i&j&k\\
 \end{vmatrix}
 $$
 
-Expanding the determinant:
-
 $$
-n=(2(1)-0(1),
-0(0)-1(1),
-1(1)-2(0))
+=(2,-1,1)
 $$
 
-Therefore:
+Therefore, the normal vector is:
 
 $$
 \boxed{n=(2,-1,1)}
 $$
 
-### 3. Constructing AD and Checking the Dot Product
+### 3. Constructing AD and checking the dot product
 
-First, I calculate AD:
+First, calculate AD:
 
 $$
 \overrightarrow{AD}=D-A
 $$
 
 $$
-=(2,5,1)
+=(2-0,5-0,1-0)
 $$
 
-Now I check the dot product with the normal vector:
+$$
+\boxed{\overrightarrow{AD}=(2,5,1)}
+$$
+
+Now calculate the dot product with the normal vector:
 
 $$
 \overrightarrow{AD}\cdot n
+=
+(2,5,1)\cdot(2,-1,1)
+$$
+
+$$
 =2(2)+5(-1)+1(1)
 $$
 
@@ -104,15 +112,13 @@ $$
 \boxed{\overrightarrow{AD}\cdot n=0}
 $$
 
-### 4. Checking if D Lies in the Plane
+### 4. Checking whether the four points are coplanar
 
-The dot product is zero, which means AD is perpendicular to the normal vector.
+The dot product is zero, which means that AD is perpendicular to the normal vector n.
 
-Therefore, AD lies in the plane determined by A, B and C.
+The vectors AB and AC define the plane through A, B, and C. Their cross product gives a normal vector to this plane.
 
-So point D also lies in the same plane.
-
-## Conclusion
+A point D lies in this plane if the vector AD is perpendicular to the normal vector.
 
 Since:
 
@@ -120,6 +126,12 @@ $$
 \overrightarrow{AD}\cdot n=0
 $$
 
-point D belongs to the plane determined by A, B and C.
+point D lies in the same plane as A, B, and C.
 
-Therefore, all four points lie in the same plane.
+Therefore:
+
+$$
+\boxed{\text{The four points are coplanar.}}
+$$
+
+This criterion works because the normal vector is perpendicular to every direction lying in the plane. If AD is also perpendicular to the normal vector, it lies in the plane.

@@ -1,28 +1,19 @@
 # Exercise 10. Triangle Area from Vectors
 
-## Given Points
+## Question
 
-We are given three points:
+The points A = (0, 0, 0), B = (2, 1, 0), and C = (1, 3, 2) form a triangle.
 
-$$
-A=(0,0,0)
-$$
-
-$$
-B=(2,1,0)
-$$
-
-$$
-C=(1,3,2)
-$$
-
-We need to construct AB and AC, calculate the area of the parallelogram using the cross product, and then find the area of the triangle.
+1. Construct AB and AC.
+2. Compute the area of the parallelogram using the cross product.
+3. Find the area of the triangle.
+4. Explain why the triangle area is one half of the parallelogram area.
 
 ## Solution
 
-### 1. Finding the Vectors AB and AC
+### 1. Constructing the vectors AB and AC
 
-First, I subtract the coordinates of A from B:
+To find the vectors, subtract the coordinates of A from B and C.
 
 $$
 \overrightarrow{AB}=B-A
@@ -33,10 +24,10 @@ $$
 $$
 
 $$
-\overrightarrow{AB}=(2,1,0)
+\boxed{\overrightarrow{AB}=(2,1,0)}
 $$
 
-Now I calculate AC:
+Similarly:
 
 $$
 \overrightarrow{AC}=C-A
@@ -47,12 +38,12 @@ $$
 $$
 
 $$
-\overrightarrow{AC}=(1,3,2)
+\boxed{\overrightarrow{AC}=(1,3,2)}
 $$
 
-### 2. Calculating the Cross Product
+### 2. Computing the cross product
 
-I use the cross product:
+The cross product is:
 
 $$
 \overrightarrow{AB}\times\overrightarrow{AC}
@@ -64,28 +55,14 @@ i&j&k\\
 \end{vmatrix}
 $$
 
-Expanding the determinant:
-
-$$
-=(1\cdot2-0\cdot3,\,
-0\cdot1-2\cdot2,\,
-2\cdot3-1\cdot1)
-$$
-
 $$
 =(2,-4,5)
 $$
 
-### 3. Finding the Parallelogram Area
-
-The area of the parallelogram is the length of the cross product:
+The length of this vector is:
 
 $$
-A_p=|\overrightarrow{AB}\times\overrightarrow{AC}|
-$$
-
-$$
-=\sqrt{2^2+(-4)^2+5^2}
+|(2,-4,5)|=\sqrt{2^2+(-4)^2+5^2}
 $$
 
 $$
@@ -93,55 +70,37 @@ $$
 $$
 
 $$
-\boxed{A_p=\sqrt{45}=3\sqrt{5}}
+=\sqrt{45}=3\sqrt5
 $$
 
-### 4. Finding the Triangle Area
-
-A triangle is half of a parallelogram with the same base and height.
-
-Therefore, I divide the parallelogram area by 2:
+Therefore, the area of the parallelogram is:
 
 $$
-A_t=\frac{1}{2}A_p
+\boxed{A_p=3\sqrt5}
 $$
 
-$$
-A_t=\frac{1}{2}\cdot3\sqrt{5}
-$$
+### 3. Computing the area of the triangle
+
+The area of a triangle is half the area of the parallelogram formed by the same two vectors.
 
 $$
-\boxed{A_t=\frac{3\sqrt{5}}{2}}
-$$
-
-### 5. Geometrical Explanation
-
-The cross product gives the area of the parallelogram formed by the two vectors.
-
-The triangle uses the same base and height, but its area is half of the parallelogram.
-
-## Conclusion
-
-The vectors are:
-
-$$
-\overrightarrow{AB}=(2,1,0)
+A_t=\frac12 A_p
 $$
 
 $$
-\overrightarrow{AC}=(1,3,2)
+A_t=\frac12(3\sqrt5)
 $$
 
-The parallelogram area is:
-
 $$
-\boxed{3\sqrt{5}}
+\boxed{A_t=\frac{3\sqrt5}{2}}
 $$
 
-The triangle area is:
+### 4. Explaining the factor 1/2
 
-$$
-\boxed{\frac{3\sqrt{5}}{2}}
-$$
+The parallelogram can be divided into two equal triangles by drawing a diagonal.
 
-We divide by 2 because the triangle is half of the parallelogram.
+Both triangles have the same area because they have equal bases and heights.
+
+Therefore, the area of one triangle is half the area of the parallelogram.
+
+This is why we multiply the cross product length by 1/2 when calculating the triangle area.

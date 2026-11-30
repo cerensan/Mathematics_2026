@@ -1,27 +1,29 @@
 # Exercise 6. Projection and Perpendicular Component
 
-## Given Vectors
+## Question
 
-We are given:
+Find the projection of u = (4, 2) onto the direction v = (1, 1).
+
+Then compute:
 
 $$
-u=(4,2), \quad v=(1,1)
+r=u-\operatorname{proj}_{v}u
 $$
 
-We need to find the projection of u onto v, calculate the perpendicular component r, and check that r is perpendicular to v.
+Verify that r · v = 0 and explain this result geometrically.
 
 ## Solution
 
-### 1. Finding the Projection
+### 1. Finding the projection
 
-I use the projection formula:
+The projection formula is:
 
 $$
-\operatorname{proj}_v u =
+\operatorname{proj}_{v}u=
 \frac{u\cdot v}{v\cdot v}v
 $$
 
-First, I calculate the dot products:
+First, calculate the dot products:
 
 $$
 u\cdot v=4(1)+2(1)=6
@@ -31,32 +33,24 @@ $$
 v\cdot v=1^2+1^2=2
 $$
 
-Now I substitute:
+Now substitute into the formula:
 
 $$
-\operatorname{proj}_v u =
+\operatorname{proj}_{v}u=
 \frac{6}{2}(1,1)
 $$
 
 $$
-=3(1,1)
+\boxed{\operatorname{proj}_{v}u=(3,3)}
 $$
 
-Therefore:
+### 2. Finding the perpendicular residual
+
+We use the formula:
 
 $$
-\boxed{\operatorname{proj}_v u=(3,3)}
+r=u-\operatorname{proj}_{v}u
 $$
-
-### 2. Finding the Perpendicular Component
-
-The question gives:
-
-$$
-r=u-\operatorname{proj}_v u
-$$
-
-I substitute the values:
 
 $$
 r=(4,2)-(3,3)
@@ -66,42 +60,32 @@ $$
 \boxed{r=(1,-1)}
 $$
 
-### 3. Checking Perpendicularity
+### 3. Checking perpendicularity
 
-To check if r is perpendicular to v, I calculate their dot product:
+To check the result, calculate the dot product of r and v.
 
 $$
 r\cdot v=1(1)+(-1)(1)
 $$
 
 $$
-r\cdot v=1-1=0
-$$
-
-Since the dot product is zero, the two vectors are perpendicular.
-
-### 4. Geometrical Explanation
-
-The projection is the part of u that goes in the direction of v.
-
-The remaining vector r is perpendicular to v. Together, the projection and r give the original vector u.
-
-## Conclusion
-
-The results are:
-
-$$
-\operatorname{proj}_v u=(3,3)
+=1-1
 $$
 
 $$
-r=(1,-1)
+\boxed{r\cdot v=0}
 $$
 
-And:
+Therefore, the residual is perpendicular to v.
 
-$$
-r\cdot v=0
-$$
+### 4. Geometric explanation
 
-So the perpendicularity condition is satisfied.
+The projection is the part of u that lies in the direction of v.
+
+The residual r is the part that remains after subtracting the projection from u.
+
+Geometrically, the residual represents the perpendicular component of u relative to the direction of v. It is the shortest vector from the tip of u to the line in the direction of v.
+
+Since the residual is perpendicular to v, their dot product is zero.
+
+This shows that the original vector is divided into two perpendicular components: one parallel to v and one perpendicular to v.

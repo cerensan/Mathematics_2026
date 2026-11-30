@@ -1,26 +1,37 @@
 # Exercise 11. Decomposition into Parallel and Perpendicular Components
 
-## Given Vectors
+## Question
 
-We are given:
+Decompose u = (3, 4) into components parallel and perpendicular to v = (1, 2).
+
+Check:
 
 $$
-u=(3,4), \quad v=(1,2)
+u=u_{\parallel}+u_{\perp}
 $$
 
-We need to decompose u into parallel and perpendicular components. Then we check that their sum is u and that the perpendicular component has a zero dot product with v.
+and
+
+$$
+u_{\perp}\cdot v=0
+$$
+
+Explain why these are two independent checks of correctness.
 
 ## Solution
 
-### 1. Finding the Parallel Component
+### 1. Finding the parallel component
 
-First, I use the projection formula:
+The parallel component is the projection of u onto v.
+
+We use the projection formula:
 
 $$
-u_{\parallel}=\frac{u\cdot v}{v\cdot v}v
+u_{\parallel}=
+\frac{u\cdot v}{v\cdot v}v
 $$
 
-I calculate the dot products:
+First, calculate the dot products:
 
 $$
 u\cdot v=3(1)+4(2)=11
@@ -30,7 +41,7 @@ $$
 v\cdot v=1^2+2^2=5
 $$
 
-Now I substitute:
+Now substitute:
 
 $$
 u_{\parallel}=\frac{11}{5}(1,2)
@@ -43,9 +54,9 @@ $$
 \left(\frac{11}{5},\frac{22}{5}\right)}
 $$
 
-### 2. Finding the Perpendicular Component
+### 2. Finding the perpendicular component
 
-I subtract the parallel component from u:
+We subtract the parallel component from the original vector.
 
 $$
 u_{\perp}=u-u_{\parallel}
@@ -67,15 +78,13 @@ $$
 \left(\frac45,-\frac25\right)}
 $$
 
-### 3. Checking the Sum
+### 3. Checking the reconstruction
 
-The first condition is:
+We check whether the two components give back the original vector.
 
 $$
-u=u_{\parallel}+u_{\perp}
+u_{\parallel}+u_{\perp}
 $$
-
-I add the two components:
 
 $$
 =\left(\frac{11}{5},\frac{22}{5}\right)
@@ -87,47 +96,37 @@ $$
 $$
 
 $$
-=(3,4)
+=\boxed{(3,4)=u}
 $$
 
-This is equal to the original vector u.
+The reconstruction is correct.
 
-### 4. Checking Perpendicularity
+### 4. Checking orthogonality
 
-The second condition is:
-
-$$
-u_{\perp}\cdot v=0
-$$
-
-I calculate:
+Now we check whether the perpendicular component is perpendicular to v.
 
 $$
-=\frac45(1)-\frac25(2)
+u_{\perp}\cdot v
+=
+\left(\frac45,-\frac25\right)\cdot(1,2)
 $$
 
 $$
-=\frac45-\frac45=0
-$$
-
-So the perpendicular component is really perpendicular to v.
-
-### 5. Explanation
-
-These are two different checks.
-
-The first check shows that both components together give the original vector. The second check shows that the perpendicular component has a 90-degree angle with v.
-
-## Conclusion
-
-The two components are:
-
-$$
-u_{\parallel}=\left(\frac{11}{5},\frac{22}{5}\right)
+=\frac45-\frac45
 $$
 
 $$
-u_{\perp}=\left(\frac45,-\frac25\right)
+\boxed{u_{\perp}\cdot v=0}
 $$
 
-Both conditions are satisfied.
+Since the dot product is zero, the perpendicular component is perpendicular to v.
+
+### 5. Why are these two independent checks?
+
+The reconstruction check confirms that the parallel and perpendicular components add up to the original vector.
+
+The orthogonality check confirms that the perpendicular component really forms a right angle with v.
+
+These checks are independent because one only checks the sum of the components, while the other checks their geometric relationship.
+
+Both conditions are necessary to confirm that the decomposition is correct.

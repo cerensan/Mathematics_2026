@@ -1,65 +1,61 @@
 # Exercise 4. Plane Through Three Points
 
-## Given
+## Question
 
-We are given three points:
-
-$$
-A=(1,0,0)
-$$
+Find the equation of the plane through:
 
 $$
-B=(0,1,0)
+A=(1,0,0),\quad B=(0,1,0),\quad C=(0,0,1)
 $$
 
-$$
-C=(0,0,1)
-$$
+First construct two vectors lying in the plane, and then use the cross product.
 
-We need to find the plane through these three points using the cross product.
+Check the resulting equation on all three points.
 
 ## Solution
 
-### 1. Constructing Two Vectors
+### 1. Constructing two vectors in the plane
 
-First, I calculate AB:
-
-$$
-AB=B-A
-$$
+First, calculate AB:
 
 $$
-AB=(0-1,1-0,0-0)
+\overrightarrow{AB}=B-A
 $$
 
 $$
-AB=(-1,1,0)
+=(-1,1,0)
 $$
 
-Now I calculate AC:
+Now calculate AC:
 
 $$
-AC=C-A
-$$
-
-$$
-AC=(0-1,0-0,1-0)
+\overrightarrow{AC}=C-A
 $$
 
 $$
-AC=(-1,0,1)
+=(-1,0,1)
 $$
 
-### 2. Finding the Normal Vector
-
-I use the cross product:
+Therefore:
 
 $$
-n=AB\times AC
+\boxed{\overrightarrow{AB}=(-1,1,0)}
 $$
 
 $$
-n=
+\boxed{\overrightarrow{AC}=(-1,0,1)}
+$$
+
+### 2. Finding the normal vector
+
+We calculate the cross product:
+
+$$
+n=\overrightarrow{AB}\times\overrightarrow{AC}
+$$
+
+$$
+=
 \begin{vmatrix}
 i&j&k\\
 -1&1&0\\
@@ -68,7 +64,7 @@ i&j&k\\
 $$
 
 $$
-n=(1,1,1)
+=(1,1,1)
 $$
 
 Therefore:
@@ -77,60 +73,42 @@ $$
 \boxed{n=(1,1,1)}
 $$
 
-### 3. Finding the Plane Equation
+### 3. Finding the plane equation
 
-I use point A and the normal vector:
+Using point A = (1, 0, 0) and the normal vector:
 
 $$
 1(x-1)+1(y-0)+1(z-0)=0
 $$
 
-Simplifying:
-
 $$
-x-1+y+z=0
+\boxed{x+y+z-1=0}
 $$
 
-Therefore:
+### 4. Checking all three points
+
+For A = (1, 0, 0):
 
 $$
-\boxed{x+y+z=1}
+1+0+0-1=0
 $$
 
-### 4. Checking All Three Points
-
-For A=(1,0,0):
+For B = (0, 1, 0):
 
 $$
-1+0+0=1
+0+1+0-1=0
 $$
 
-For B=(0,1,0):
+For C = (0, 0, 1):
 
 $$
-0+1+0=1
+0+0+1-1=0
 $$
 
-For C=(0,0,1):
+All three points satisfy the equation.
 
-$$
-0+0+1=1
-$$
-
-All three points satisfy the plane equation.
-
-## Conclusion
-
-The normal vector is:
-
-$$
-n=(1,1,1)
-$$
-
-The equation of the plane is:
+Therefore, the final plane equation is:
 
 $$
 \boxed{x+y+z=1}
 $$
-
-All three points lie on this plane.

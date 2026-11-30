@@ -1,45 +1,33 @@
 # Exercise 9. Distances
 
-## Given
+## Question
 
-First, we have a point:
+Compute:
+
+1. The distance from P = (2, 3) to the line 3x + 4y - 10 = 0.
+2. The distance from Q = (2, -1, 3) to the plane 2x - 2y + z - 4 = 0.
+
+Compare the two formulas and explain their common connection with the normal direction.
+
+## Solution
+
+### 1. Distance from a point to a line
+
+The distance formula is:
 
 $$
-P=(2,3)
+d=\frac{|ax_0+by_0+c|}{\sqrt{a^2+b^2}}
 $$
 
-And a line:
+The given line is:
 
 $$
 3x+4y-10=0
 $$
 
-Second, we have:
+The point is P = (2, 3).
 
-$$
-Q=(2,-1,3)
-$$
-
-And a plane:
-
-$$
-2x-2y+z-4=0
-$$
-
-We need to calculate both distances and compare the formulas.
-
-## Solution
-
-### 1. Distance from P to the Line
-
-I use the distance formula:
-
-$$
-d=\frac{|ax_0+by_0+c|}
-{\sqrt{a^2+b^2}}
-$$
-
-Substituting the values:
+Substitute the values:
 
 $$
 d=\frac{|3(2)+4(3)-10|}
@@ -57,19 +45,27 @@ $$
 Therefore:
 
 $$
-\boxed{d=\frac85}
+\boxed{d(P,L)=\frac85}
 $$
 
-### 2. Distance from Q to the Plane
+### 2. Distance from a point to a plane
 
-I use the plane distance formula:
+The distance formula is:
 
 $$
 d=\frac{|ax_0+by_0+cz_0+d|}
 {\sqrt{a^2+b^2+c^2}}
 $$
 
-Substituting the values:
+The plane is:
+
+$$
+2x-2y+z-4=0
+$$
+
+The point is Q = (2, -1, 3).
+
+Substitute the values:
 
 $$
 d=\frac{|2(2)-2(-1)+3-4|}
@@ -81,35 +77,23 @@ $$
 $$
 
 $$
-=\frac5{3}
+=\frac{5}{3}
 $$
 
 Therefore:
 
 $$
-\boxed{d=\frac53}
+\boxed{d(Q,\Pi)=\frac53}
 $$
 
-### 3. Comparing the Two Formulas
+### 3. Comparing the two formulas
 
-Both formulas calculate the shortest distance from a point to a line or a plane.
+Both formulas use the normal direction to calculate distance.
 
-The main difference is that the line is in 2D and the plane is in 3D.
+For a line in 2D, the normal vector is (a, b).
 
-Both formulas use the normal direction to find the shortest distance.
+For a plane in 3D, the normal vector is (a, b, c).
 
-## Conclusion
+The numerator gives the absolute value of the displacement in the normal direction, while the denominator normalizes the result by the length of the normal vector.
 
-The distance from P to the line is:
-
-$$
-\boxed{\frac85}
-$$
-
-The distance from Q to the plane is:
-
-$$
-\boxed{\frac53}
-$$
-
-Both calculations use the normal direction.
+Therefore, both formulas measure the shortest perpendicular distance from a point to a line or a plane.

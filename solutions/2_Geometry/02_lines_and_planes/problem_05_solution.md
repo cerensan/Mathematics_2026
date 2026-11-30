@@ -1,8 +1,8 @@
 # Exercise 5. Relative Position of Two Lines
 
-## Given
+## Question
 
-We are given two lines:
+Analyze the position of the two lines:
 
 $$
 L_1:(x,y,z)=(1,1,0)+t(1,2,1)
@@ -12,57 +12,11 @@ $$
 L_2:(x,y,z)=(2,0,1)+s(0,1,-1)
 $$
 
-We need to check if they intersect, are parallel, or are skew.
+If they intersect, give the intersection point. If not, determine whether they are parallel or skew. Justify the classification.
 
 ## Solution
 
-### 1. Finding the Coordinates
-
-For the first line:
-
-$$
-x=1+t,\quad y=1+2t,\quad z=t
-$$
-
-For the second line:
-
-$$
-x=2,\quad y=s,\quad z=1-s
-$$
-
-### 2. Checking the Intersection
-
-I compare the coordinates:
-
-$$
-1+t=2 \Rightarrow t=1
-$$
-
-From the z-coordinate:
-
-$$
-t=1-s
-$$
-
-$$
-1=1-s \Rightarrow s=0
-$$
-
-Now I check the y-coordinate:
-
-$$
-1+2(1)=0
-$$
-
-$$
-3\neq 0
-$$
-
-So, the coordinates do not give the same point.
-
-The lines do not intersect.
-
-### 3. Checking if They Are Parallel
+### 1. Comparing the direction vectors
 
 The direction vectors are:
 
@@ -78,12 +32,64 @@ These vectors are not scalar multiples of each other.
 
 Therefore, the lines are not parallel.
 
-## Conclusion
+### 2. Checking whether the lines intersect
 
-The lines do not intersect and their direction vectors are not parallel.
+Write the coordinate equations:
 
-Therefore:
+For L1:
+
+$$
+x=1+t,\quad y=1+2t,\quad z=t
+$$
+
+For L2:
+
+$$
+x=2,\quad y=s,\quad z=1-s
+$$
+
+If the lines intersect, their coordinates must be equal.
+
+From the x-coordinates:
+
+$$
+1+t=2
+$$
+
+$$
+t=1
+$$
+
+From the y-coordinates:
+
+$$
+1+2(1)=s
+$$
+
+$$
+s=3
+$$
+
+Now check the z-coordinates:
+
+$$
+t=1
+$$
+
+$$
+1-s=1-3=-2
+$$
+
+Since 1 is not equal to -2, the lines do not intersect.
+
+### 3. Final classification
+
+The direction vectors are not parallel, and the coordinate equations do not give a common point.
+
+Therefore, the lines are skew lines.
 
 $$
 \boxed{\text{The lines are skew.}}
 $$
+
+They do not intersect and are not parallel.

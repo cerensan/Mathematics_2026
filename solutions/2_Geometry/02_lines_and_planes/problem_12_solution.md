@@ -1,8 +1,8 @@
 # Exercise 12. Intersection Line of Two Planes
 
-## Given
+## Question
 
-The two planes are:
+Find a parametric equation of the line that is the intersection of:
 
 $$
 x+y+z=3
@@ -12,17 +12,23 @@ $$
 x-y+z=1
 $$
 
-We need to find their intersection line and its direction vector in two ways.
+Find its direction vector in two ways: from the system of equations and from the cross product of the normal vectors. Compare the results.
 
 ## Solution
 
-### 1. Finding the Intersection Line
+### 1. Finding the direction vector from the system
 
-I subtract the second equation from the first:
+We have:
 
 $$
-(x+y+z)-(x-y+z)=3-1
+x+y+z=3
 $$
+
+$$
+x-y+z=1
+$$
+
+Subtract the second equation from the first:
 
 $$
 2y=2
@@ -32,7 +38,7 @@ $$
 y=1
 $$
 
-I substitute y=1 into the first equation:
+Substitute y = 1 into the first equation:
 
 $$
 x+1+z=3
@@ -42,27 +48,36 @@ $$
 x+z=2
 $$
 
-I choose x=t. Then:
+Let z = t. Then:
 
 $$
-z=2-t
+x=2-t
 $$
 
 Therefore, the parametric equation is:
 
 $$
-\boxed{(x,y,z)=(0,1,2)+t(1,0,-1)}
+\boxed{
+\begin{cases}
+x=2-t\\
+y=1\\
+z=t
+\end{cases}}
 $$
 
-### 2. Finding the Direction Vector from the Equations
-
-From the parametric equation, the direction vector is:
+A point on the line is:
 
 $$
-\boxed{v=(1,0,-1)}
+A=(2,1,0)
 $$
 
-### 3. Finding the Direction Vector Using Cross Product
+The direction vector is:
+
+$$
+\boxed{v_1=(-1,0,1)}
+$$
+
+### 2. Finding the direction vector using the cross product
 
 The normal vectors of the planes are:
 
@@ -74,32 +89,49 @@ $$
 n_2=(1,-1,1)
 $$
 
-I calculate their cross product:
+The direction vector of the intersection line is perpendicular to both normal vectors.
+
+Therefore, we calculate:
 
 $$
-v=n_1\times n_2
+v_2=n_1\times n_2
 $$
 
 $$
-v=(2,0,-2)
+=
+\begin{vmatrix}
+i&j&k\\
+1&1&1\\
+1&-1&1
+\end{vmatrix}
 $$
 
-Dividing by 2:
-
 $$
-\boxed{v=(1,0,-1)}
+=(2,0,-2)
 $$
 
-### 4. Comparing the Results
+### 3. Comparing the results
 
-Both methods give the same direction vector.
-
-## Conclusion
-
-The intersection line is:
+The first method gives:
 
 $$
-\boxed{(x,y,z)=(0,1,2)+t(1,0,-1)}
+v_1=(-1,0,1)
 $$
 
-The two methods give the same direction because the cross product of the normal vectors is perpendicular to both normals.
+The second method gives:
+
+$$
+v_2=(2,0,-2)
+$$
+
+These vectors are scalar multiples:
+
+$$
+v_2=-2v_1
+$$
+
+Therefore, they describe the same direction.
+
+Both methods give the same intersection line.
+
+The algebraic method uses the system of equations, while the geometric method uses the normal vectors and their cross product.

@@ -1,8 +1,22 @@
 # Exercise 7. Linear Dependence Without Heavy Computation
 
-## Given Vectors
+## Question
 
-We are given three vectors:
+Given:
+
+$$
+u=(1,2,3),\quad
+v=(2,4,6),\quad
+w=(0,1,1)
+$$
+
+Identify a specific relation between u and v, decide whether the three vectors can be linearly independent, and explain why no long calculation is needed.
+
+## Solution
+
+### 1. Finding the relation between u and v
+
+Compare the components of the two vectors:
 
 $$
 u=(1,2,3)
@@ -12,27 +26,7 @@ $$
 v=(2,4,6)
 $$
 
-$$
-w=(0,1,1)
-$$
-
-We need to find a relation between u and v and decide whether the three vectors are linearly independent.
-
-## Solution
-
-### 1. Finding the Relation
-
-First, I compare the vectors u and v.
-
-We can see that every component of v is two times the corresponding component of u.
-
-$$
-2u=2(1,2,3)
-$$
-
-$$
-2u=(2,4,6)
-$$
+We can see that every component of v is twice the corresponding component of u.
 
 Therefore:
 
@@ -40,26 +34,34 @@ $$
 \boxed{v=2u}
 $$
 
-### 2. Checking Linear Independence
+This means that the vectors are scalar multiples of each other.
 
-Since v is already a multiple of u, these two vectors are linearly dependent.
+### 2. Checking linear independence
 
-This means that the three vectors cannot be linearly independent.
+The three vectors cannot be linearly independent because u and v are already linearly dependent.
 
-We do not need a long calculation because we already found a relation between two of the vectors.
-
-### 3. Explanation
-
-For a set of vectors to be linearly independent, none of the vectors should be a combination of the others in a non-trivial way.
-
-Here, v can be written as 2u, so the condition is not satisfied.
-
-## Conclusion
-
-The three vectors are linearly dependent because:
+We can show this using the relation:
 
 $$
-v=2u
+2u-v+0w=0
 $$
 
-Therefore, they cannot be linearly independent. No further calculation is needed.
+The coefficients are not all zero, so this is a non-trivial linear relation.
+
+Therefore, the three vectors are linearly dependent.
+
+### 3. Why no long calculation is needed
+
+There is no need to calculate a determinant or use a longer method.
+
+We can see directly that v is twice u. Since one vector is a scalar multiple of another, the set of three vectors is automatically linearly dependent.
+
+### Conclusion
+
+The relation between the first two vectors is:
+
+$$
+\boxed{v=2u}
+$$
+
+Therefore, the three vectors are linearly dependent and cannot be linearly independent.

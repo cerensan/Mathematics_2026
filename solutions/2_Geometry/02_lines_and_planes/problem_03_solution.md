@@ -1,50 +1,56 @@
 # Exercise 3. Plane Through a Point with a Given Normal Vector
 
-## Given
+## Question
 
-We are given:
+Find the equation of the plane through P = (1, -2, 3) and perpendicular to n = (2, 1, -1).
 
-$$
-P=(1,-2,3)
-$$
-
-$$
-n=(2,1,-1)
-$$
-
-We need to find the equation of the plane.
+Check the result by substituting the point P and explain the role of the normal vector.
 
 ## Solution
 
-### 1. Finding the Plane Equation
+### 1. Using the plane equation
 
-I use the plane formula:
-
-$$
-n\cdot((x,y,z)-P)=0
-$$
-
-Substituting the values:
+The general equation of a plane is:
 
 $$
-2(x-1)+(y+2)-(z-3)=0
+ax+by+cz+d=0
 $$
 
-Expanding:
+The normal vector gives the coefficients of the equation.
+
+Since n = (2, 1, -1), we have:
 
 $$
-2x-2+y+2-z+3=0
+2x+y-z+d=0
 $$
 
-Therefore:
+### 2. Finding the constant
+
+The plane passes through P = (1, -2, 3).
+
+Substitute these coordinates:
+
+$$
+2(1)+(-2)-3+d=0
+$$
+
+$$
+2-2-3+d=0
+$$
+
+$$
+d=3
+$$
+
+Therefore, the plane equation is:
 
 $$
 \boxed{2x+y-z+3=0}
 $$
 
-### 2. Checking the Point
+### 3. Checking the point P
 
-I substitute P=(1,-2,3):
+Substitute P = (1, -2, 3):
 
 $$
 2(1)+(-2)-3+3=0
@@ -54,20 +60,16 @@ $$
 2-2-3+3=0
 $$
 
-The result is zero, so the point satisfies the equation.
-
-### 3. Role of the Normal Vector
-
-The normal vector is perpendicular to the plane.
-
-It shows the direction that is perpendicular to every direction lying in the plane.
-
-## Conclusion
-
-The equation of the plane is:
-
 $$
-\boxed{2x+y-z+3=0}
+\boxed{0=0}
 $$
 
-The given point satisfies the equation.
+The point satisfies the plane equation.
+
+### 4. Explaining the role of the normal vector
+
+The normal vector is perpendicular to every direction lying in the plane.
+
+It determines the orientation of the plane. The plane contains all points whose displacement from P is perpendicular to the normal vector.
+
+This is why the normal vector is used to construct the plane equation.
