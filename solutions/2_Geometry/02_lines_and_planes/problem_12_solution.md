@@ -31,21 +31,19 @@ $$
 Subtract the second equation from the first:
 
 $$
-2y=2
-$$
-
-$$
-y=1
+\begin{aligned}
+2y&=2\\
+y&=1
+\end{aligned}
 $$
 
 Substitute y = 1 into the first equation:
 
 $$
-x+1+z=3
-$$
-
-$$
-x+z=2
+\begin{aligned}
+x+1+z&=3\\
+x+z&=2
+\end{aligned}
 $$
 
 Let z = t. Then:
@@ -98,16 +96,15 @@ v_2=n_1\times n_2
 $$
 
 $$
-=
+\begin{aligned}
+v_2&=
 \begin{vmatrix}
 i&j&k\\
 1&1&1\\
 1&-1&1
-\end{vmatrix}
-$$
-
-$$
-=(2,0,-2)
+\end{vmatrix}\\
+&=(2,0,-2)
+\end{aligned}
 $$
 
 ### 3. Comparing the results

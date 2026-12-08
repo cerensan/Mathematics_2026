@@ -25,6 +25,8 @@ For $T=HS$, find $T^{-1}$ in two ways:
 
 Compare the results. Also calculate $H^{-1}S^{-1}$ and verify that the incorrect order gives a different matrix.
 
+Explain why a composition of transformations must be undone in reverse order.
+
 ## Solution
 
 First, I calculate $T=HS$:
@@ -167,6 +169,20 @@ $$
 
 This is not the identity matrix. Therefore, the opposite order does not give the inverse of $T$.
 
+## Why Must the Order Be Reversed?
+
+The composition $T=HS$ means that the transformation $S$ is applied first, followed by the transformation $H$.
+
+To undo the composition, we must reverse these steps. First, we apply $H^{-1}$ to undo the shear, and then we apply $S^{-1}$ to undo the scaling.
+
+This is why the inverse of a product is written in reverse order:
+
+$$
+(HS)^{-1}=S^{-1}H^{-1}
+$$
+
+The order matters because matrix multiplication is generally not commutative. Reversing the order ensures that each transformation is undone correctly.
+
 ## Conclusion
 
 Both methods give the same inverse:
@@ -181,4 +197,4 @@ T^{-1}=
 }
 $$
 
-This exercise shows that when finding the inverse of a product, the order of the matrices must be reversed. Multiplying them in the wrong order gives a different result.s
+This exercise shows that when finding the inverse of a product, the order of the matrices must be reversed. Multiplying them in the wrong order gives a different result.

@@ -34,11 +34,17 @@ $$
 First, calculate the dot products:
 
 $$
-u\cdot v=3(1)+4(2)=11
+\begin{aligned}
+u\cdot v&=3(1)+4(2)\\
+&=11
+\end{aligned}
 $$
 
 $$
-v\cdot v=1^2+2^2=5
+\begin{aligned}
+v\cdot v&=1^2+2^2\\
+&=5
+\end{aligned}
 $$
 
 Now substitute:
@@ -50,8 +56,10 @@ $$
 Therefore:
 
 $$
-\boxed{u_{\parallel}=
-\left(\frac{11}{5},\frac{22}{5}\right)}
+\boxed{
+u_{\parallel}=
+\left(\frac{11}{5},\frac{22}{5}\right)
+}
 $$
 
 ### 2. Finding the perpendicular component
@@ -63,19 +71,16 @@ u_{\perp}=u-u_{\parallel}
 $$
 
 $$
-=(3,4)-\left(\frac{11}{5},\frac{22}{5}\right)
+u_{\perp}=(3,4)-\left(\frac{11}{5},\frac{22}{5}\right)
 $$
 
 $$
-=\left(\frac{15}{5}-\frac{11}{5},
-\frac{20}{5}-\frac{22}{5}\right)
-$$
-
-Therefore:
-
-$$
-\boxed{u_{\perp}=
-\left(\frac45,-\frac25\right)}
+\begin{aligned}
+u_{\perp}
+&=\left(\frac{15}{5}-\frac{11}{5},
+\frac{20}{5}-\frac{22}{5}\right)\\
+&=\boxed{\left(\frac45,-\frac25\right)}
+\end{aligned}
 $$
 
 ### 3. Checking the reconstruction
@@ -83,20 +88,13 @@ $$
 We check whether the two components give back the original vector.
 
 $$
+\begin{aligned}
 u_{\parallel}+u_{\perp}
-$$
-
-$$
-=\left(\frac{11}{5},\frac{22}{5}\right)
-+\left(\frac45,-\frac25\right)
-$$
-
-$$
-=\left(\frac{15}{5},\frac{20}{5}\right)
-$$
-
-$$
-=\boxed{(3,4)=u}
+&=\left(\frac{11}{5},\frac{22}{5}\right)
++\left(\frac45,-\frac25\right)\\
+&=\left(\frac{15}{5},\frac{20}{5}\right)\\
+&=\boxed{(3,4)=u}
+\end{aligned}
 $$
 
 The reconstruction is correct.
@@ -106,17 +104,12 @@ The reconstruction is correct.
 Now we check whether the perpendicular component is perpendicular to v.
 
 $$
+\begin{aligned}
 u_{\perp}\cdot v
-=
-\left(\frac45,-\frac25\right)\cdot(1,2)
-$$
-
-$$
-=\frac45-\frac45
-$$
-
-$$
-\boxed{u_{\perp}\cdot v=0}
+&=\left(\frac45,-\frac25\right)\cdot(1,2)\\
+&=\frac45-\frac45\\
+&=\boxed{0}
+\end{aligned}
 $$
 
 Since the dot product is zero, the perpendicular component is perpendicular to v.

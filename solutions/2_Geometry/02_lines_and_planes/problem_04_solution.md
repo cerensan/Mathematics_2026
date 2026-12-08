@@ -19,21 +19,21 @@ Check the resulting equation on all three points.
 First, calculate AB:
 
 $$
-\overrightarrow{AB}=B-A
-$$
-
-$$
-=(-1,1,0)
+\begin{aligned}
+\overrightarrow{AB}
+&=B-A\\
+&=(-1,1,0)
+\end{aligned}
 $$
 
 Now calculate AC:
 
 $$
-\overrightarrow{AC}=C-A
-$$
-
-$$
-=(-1,0,1)
+\begin{aligned}
+\overrightarrow{AC}
+&=C-A\\
+&=(-1,0,1)
+\end{aligned}
 $$
 
 Therefore:
@@ -51,20 +51,16 @@ $$
 We calculate the cross product:
 
 $$
-n=\overrightarrow{AB}\times\overrightarrow{AC}
-$$
-
-$$
-=
+\begin{aligned}
+n&=\overrightarrow{AB}\times\overrightarrow{AC}\\
+&=
 \begin{vmatrix}
 i&j&k\\
 -1&1&0\\
 -1&0&1
-\end{vmatrix}
-$$
-
-$$
-=(1,1,1)
+\end{vmatrix}\\
+&=(1,1,1)
+\end{aligned}
 $$
 
 Therefore:

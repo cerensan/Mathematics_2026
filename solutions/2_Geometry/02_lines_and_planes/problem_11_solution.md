@@ -35,11 +35,10 @@ v_2=P-A
 $$
 
 $$
-=(0-1,2-0,1-2)
-$$
-
-$$
-\boxed{v_2=(-1,2,-1)}
+\begin{aligned}
+v_2&=(0-1,2-0,1-2)\\
+&=\boxed{(-1,2,-1)}
+\end{aligned}
 $$
 
 These two vectors are not scalar multiples, so they determine a plane.
@@ -53,16 +52,15 @@ n=v_1\times v_2
 $$
 
 $$
-=
+\begin{aligned}
+n&=
 \begin{vmatrix}
 i&j&k\\
 1&1&-1\\
 -1&2&-1
-\end{vmatrix}
-$$
-
-$$
-=(1,2,3)
+\end{vmatrix}\\
+&=(1,2,3)
+\end{aligned}
 $$
 
 Therefore:
@@ -84,7 +82,10 @@ $$
 Expand:
 
 $$
-x-1+2y+3z-6=0
+\begin{aligned}
+x-1+2y+3z-6&=0\\
+x+2y+3z-7&=0
+\end{aligned}
 $$
 
 Therefore:
@@ -104,15 +105,11 @@ $$
 Substitute into the plane equation:
 
 $$
-(1+t)+2t+3(2-t)-7=0
-$$
-
-$$
-1+t+2t+6-3t-7=0
-$$
-
-$$
-0=0
+\begin{aligned}
+(1+t)+2t+3(2-t)-7
+&=1+t+2t+6-3t-7\\
+&=0
+\end{aligned}
 $$
 
 The equation is satisfied for every value of t.
@@ -124,15 +121,11 @@ Therefore, the entire line lies in the plane.
 Substitute P = (0, 2, 1):
 
 $$
-0+2(2)+3(1)-7=0
-$$
-
-$$
-0+4+3-7=0
-$$
-
-$$
-\boxed{0=0}
+\begin{aligned}
+0+2(2)+3(1)-7
+&=0+4+3-7\\
+&=0
+\end{aligned}
 $$
 
 The point also lies in the plane.

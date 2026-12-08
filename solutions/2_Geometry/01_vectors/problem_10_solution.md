@@ -16,29 +16,15 @@ The points A = (0, 0, 0), B = (2, 1, 0), and C = (1, 3, 2) form a triangle.
 To find the vectors, subtract the coordinates of A from B and C.
 
 $$
-\overrightarrow{AB}=B-A
-$$
-
-$$
-=(2-0,1-0,0-0)
-$$
-
-$$
-\boxed{\overrightarrow{AB}=(2,1,0)}
+\overrightarrow{AB}=B-A=(2-0,1-0,0-0)
+=\boxed{(2,1,0)}
 $$
 
 Similarly:
 
 $$
-\overrightarrow{AC}=C-A
-$$
-
-$$
-=(1-0,3-0,2-0)
-$$
-
-$$
-\boxed{\overrightarrow{AC}=(1,3,2)}
+\overrightarrow{AC}=C-A=(1-0,3-0,2-0)
+=\boxed{(1,3,2)}
 $$
 
 ### 2. Computing the cross product
@@ -53,24 +39,18 @@ i&j&k\\
 2&1&0\\
 1&3&2
 \end{vmatrix}
-$$
-
-$$
 =(2,-4,5)
 $$
 
 The length of this vector is:
 
 $$
-|(2,-4,5)|=\sqrt{2^2+(-4)^2+5^2}
-$$
-
-$$
-=\sqrt{4+16+25}
-$$
-
-$$
-=\sqrt{45}=3\sqrt5
+\begin{aligned}
+|(2,-4,5)|
+&=\sqrt{2^2+(-4)^2+5^2}\\
+&=\sqrt{4+16+25}\\
+&=\sqrt{45}=3\sqrt5
+\end{aligned}
 $$
 
 Therefore, the area of the parallelogram is:
@@ -84,15 +64,11 @@ $$
 The area of a triangle is half the area of the parallelogram formed by the same two vectors.
 
 $$
-A_t=\frac12 A_p
-$$
-
-$$
-A_t=\frac12(3\sqrt5)
-$$
-
-$$
-\boxed{A_t=\frac{3\sqrt5}{2}}
+\begin{aligned}
+A_t&=\frac12 A_p\\
+&=\frac12(3\sqrt5)\\
+&=\boxed{\frac{3\sqrt5}{2}}
+\end{aligned}
 $$
 
 ### 4. Explaining the factor 1/2

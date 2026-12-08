@@ -24,29 +24,23 @@ $$
 First, calculate the vector AB:
 
 $$
-\overrightarrow{AB}=B-A
-$$
-
-$$
-=(1-0,2-0,0-0)
-$$
-
-$$
-\boxed{\overrightarrow{AB}=(1,2,0)}
+\begin{aligned}
+\overrightarrow{AB}
+&=B-A\\
+&=(1-0,2-0,0-0)\\
+&=\boxed{(1,2,0)}
+\end{aligned}
 $$
 
 Now calculate AC:
 
 $$
-\overrightarrow{AC}=C-A
-$$
-
-$$
-=(0-0,1-0,1-0)
-$$
-
-$$
-\boxed{\overrightarrow{AC}=(0,1,1)}
+\begin{aligned}
+\overrightarrow{AC}
+&=C-A\\
+&=(0-0,1-0,1-0)\\
+&=\boxed{(0,1,1)}
+\end{aligned}
 $$
 
 ### 2. Finding the normal vector
@@ -54,20 +48,16 @@ $$
 We calculate the cross product of AB and AC.
 
 $$
-n=\overrightarrow{AB}\times\overrightarrow{AC}
-$$
-
-$$
-=
+\begin{aligned}
+n&=\overrightarrow{AB}\times\overrightarrow{AC}\\
+&=
 \begin{vmatrix}
 i&j&k\\
 1&2&0\\
 0&1&1
-\end{vmatrix}
-$$
-
-$$
-=(2,-1,1)
+\end{vmatrix}\\
+&=(2,-1,1)
+\end{aligned}
 $$
 
 Therefore, the normal vector is:
@@ -81,35 +71,24 @@ $$
 First, calculate AD:
 
 $$
-\overrightarrow{AD}=D-A
-$$
-
-$$
-=(2-0,5-0,1-0)
-$$
-
-$$
-\boxed{\overrightarrow{AD}=(2,5,1)}
+\begin{aligned}
+\overrightarrow{AD}
+&=D-A\\
+&=(2-0,5-0,1-0)\\
+&=\boxed{(2,5,1)}
+\end{aligned}
 $$
 
 Now calculate the dot product with the normal vector:
 
 $$
+\begin{aligned}
 \overrightarrow{AD}\cdot n
-=
-(2,5,1)\cdot(2,-1,1)
-$$
-
-$$
-=2(2)+5(-1)+1(1)
-$$
-
-$$
-=4-5+1
-$$
-
-$$
-\boxed{\overrightarrow{AD}\cdot n=0}
+&=(2,5,1)\cdot(2,-1,1)\\
+&=2(2)+5(-1)+1(1)\\
+&=4-5+1\\
+&=\boxed{0}
+\end{aligned}
 $$
 
 ### 4. Checking whether the four points are coplanar
