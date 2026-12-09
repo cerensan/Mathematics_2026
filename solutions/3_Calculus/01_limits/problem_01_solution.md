@@ -1,6 +1,6 @@
 ## Exercise 1. Dominant Terms in a Sequence
 
-We need to compute
+Compute the following limit and explain why the highest-degree terms determine the result.
 
 $$
 \lim_{n\to\infty}

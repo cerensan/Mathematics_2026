@@ -1,6 +1,6 @@
 ## Exercise 8. A Square Root in a Function Limit
 
-We need to compute
+Compute the following limit by rationalizing the numerator. Compare this method with the conjugate method used in Exercise 3, which involved a sequence limit.
 
 $$
 \lim_{x\to 4}
@@ -62,4 +62,6 @@ $$
 
 ### Explanation
 
-Multiplying by the conjugate removes the square root from the numerator and transforms the expression into a simpler form. This is the same algebraic technique used in Exercise 3, but here it is applied to a function limit instead of a sequence limit.
+Multiplying by the conjugate transforms the difference of square roots into a difference of squares. This removes the indeterminate form and allows us to simplify the expression.
+
+The same technique was used in Exercise 3. The difference is that Exercise 3 involved a sequence limit with the variable $n$, while this exercise involves a function limit with the real variable $x$. In both cases, rationalizing with the conjugate makes the expression easier to evaluate.

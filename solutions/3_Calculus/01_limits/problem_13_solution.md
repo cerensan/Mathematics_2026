@@ -1,12 +1,26 @@
 ## Exercise 13. Fundamental Trigonometric Limit
 
-Using the fundamental limit
+Using the fundamental trigonometric limit
 
 $$
-\lim_{x\to 0}\frac{\sin x}{x}=1,
+\lim_{u\to 0}\frac{\sin u}{u}=1,
 $$
 
-we compute the following limits.
+compute both of the following limits:
+
+**1.**
+
+$$
+\lim_{x\to 0}\frac{\sin 5x}{x}
+$$
+
+**2.**
+
+$$
+\lim_{x\to 0}\frac{\sin 2x}{\sin 3x}
+$$
+
+Reduce each expression to the given fundamental trigonometric limit and explain the transformations used.
 
 ### Solution
 
@@ -25,14 +39,15 @@ $$
 
 Using the substitution $u=5x$, as $x\to 0$, we have $u\to 0$.
 
-$$
-=5\cdot 1=5.
-$$
-
 Therefore,
 
 $$
-\boxed{5}
+=
+5\lim_{u\to 0}\frac{\sin u}{u}
+$$
+
+$$
+=5\cdot 1=5.
 $$
 
 **2. Second limit:**
@@ -41,7 +56,7 @@ $$
 \lim_{x\to 0}\frac{\sin 2x}{\sin 3x}
 $$
 
-We rewrite the expression:
+We rewrite the expression by introducing the required arguments in the denominators:
 
 $$
 =
@@ -55,16 +70,17 @@ $$
 \right).
 $$
 
-Using the fundamental trigonometric limit:
+Using the fundamental trigonometric limit for both factors:
 
 $$
-=1\cdot 1\cdot\frac{2}{3}.
+=
+1\cdot 1\cdot\frac{2}{3}.
 $$
 
 Therefore,
 
 $$
-\boxed{\frac{2}{3}}
+=\frac{2}{3}.
 $$
 
 ### Final Answers
@@ -83,4 +99,12 @@ $$
 
 ### Explanation
 
-Both limits are reduced to the fundamental trigonometric limit. The key idea is to transform the expressions so that the arguments of the sine functions also appear in the denominators.
+Both limits are reduced to the fundamental trigonometric limit:
+
+$$
+\lim_{u\to 0}\frac{\sin u}{u}=1.
+$$
+
+In the first limit, we introduce $5x$ in the denominator by multiplying and dividing by $5$.
+
+In the second limit, we rewrite the expression as a product of two factors that approach $1$, multiplied by the constant $\frac{2}{3}$.

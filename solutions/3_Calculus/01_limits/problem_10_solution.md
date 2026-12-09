@@ -10,22 +10,40 @@ x^2-1, & x\geq 2.
 \end{cases}
 $$
 
-We need to find $a$ so that the function is continuous at $x=2$.
+Find the value of $a$ that makes the function continuous at $x=2$. Explicitly calculate and compare the left-hand limit, the right-hand limit, and the function value at $x=2$.
 
 ### Solution
 
-For continuity, the left-hand limit, right-hand limit, and function value must all be equal.
+For the function to be continuous at $x=2$, the following three values must be equal:
+
+- The left-hand limit as $x\to 2^-$.
+- The right-hand limit as $x\to 2^+$.
+- The function value $f(2)$.
 
 **1. Left-hand limit:**
 
+For $x<2$, we use the first branch:
+
 $$
-\lim_{x\to 2^-}f(x)=2a+1.
+\lim_{x\to 2^-}f(x)
+=
+\lim_{x\to 2^-}(ax+1)
+=
+2a+1.
 $$
 
 **2. Right-hand limit:**
 
+For $x\geq 2$, we use the second branch:
+
 $$
-\lim_{x\to 2^+}f(x)=2^2-1=3.
+\lim_{x\to 2^+}f(x)
+=
+\lim_{x\to 2^+}(x^2-1)
+=
+2^2-1
+=
+3.
 $$
 
 **3. Function value:**
@@ -36,10 +54,18 @@ $$
 f(2)=2^2-1=3.
 $$
 
-**4. Continuity condition:**
+**4. Comparing the three values:**
+
+For continuity, the left-hand limit must equal the right-hand limit and the function value:
 
 $$
-2a+1=3.
+2a+1=3=3.
+$$
+
+Therefore,
+
+$$
+2a+1=3
 $$
 
 $$
@@ -58,7 +84,21 @@ $$
 
 ### Verification
 
-When $a=1$:
+When $a=1$, the three values are:
+
+$$
+\lim_{x\to 2^-}f(x)=3,
+$$
+
+$$
+\lim_{x\to 2^+}f(x)=3,
+$$
+
+$$
+f(2)=3.
+$$
+
+Thus,
 
 $$
 \lim_{x\to 2^-}f(x)

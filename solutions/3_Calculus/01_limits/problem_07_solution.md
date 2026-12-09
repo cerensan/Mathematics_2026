@@ -1,6 +1,6 @@
 ## Exercise 7. Limit at a Point and Canceling a Factor
 
-We need to compute
+Compute the following limit. Explain why the value of the function at $x=3$ is not needed to compute the limit.
 
 $$
 \lim_{x\to 3}
@@ -54,3 +54,5 @@ $$
 ### Explanation
 
 The value of the function at $x=3$ is not needed because a limit describes the behavior of the function near a point, not necessarily at the point itself. Canceling the common factor allows us to calculate the limit.
+
+Even though the original function is undefined at $x=3$, its limit exists because the simplified expression approaches $2$.

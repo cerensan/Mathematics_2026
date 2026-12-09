@@ -1,6 +1,6 @@
 ## Exercise 6. From a Sequence to a Function — Limit at Infinity
 
-We need to compute
+Compute the following limit. Compare the method with Exercise 1 and explain what changes when moving from the integer variable $n$ to the real variable $x$, and what remains the same.
 
 $$
 \lim_{x\to\infty}
@@ -26,7 +26,9 @@ Therefore,
 
 $$
 =
-\frac{3-0+0}{5+0-0}.
+\frac{3-0+0}{5+0-0}
+=
+\frac{3}{5}.
 $$
 
 ### Final Answer
@@ -37,4 +39,8 @@ $$
 
 ### Explanation
 
-The method is the same as in Exercise 1. The only difference is that we use a real variable $x$ instead of the integer variable $n$. In both cases, the highest-degree terms determine the limit of a rational expression.
+The method is the same as in Exercise 1. In Exercise 1, we use the integer variable $n$, while here we use the real variable $x$.
+
+The main difference is that a sequence is defined for integer values, whereas a function can be defined for real values. However, the same dominant-term technique applies in both cases.
+
+In both limits, we divide by the highest power of the variable. The lower-degree terms approach zero, so the ratio of the leading coefficients determines the result.s

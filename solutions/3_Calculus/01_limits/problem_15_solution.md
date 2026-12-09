@@ -1,17 +1,28 @@
 ## Exercise 15. Observation Versus Proof
 
-We choose one sequence and one function from the previous exercises.
+Choose one sequence and one function from the previous exercises.
 
 - Sequence: $a_n=\left(1+\frac{1}{n}\right)^n$
 - Function: $f(x)=\frac{1}{x-2}$
 
+Complete the following tasks:
+
+1. Calculate several terms of the chosen sequence for increasing values of $n$ and compare them with its limit.
+2. Calculate function values as $x$ approaches $2$ from the left and from the right.
+3. Draw a sketch of the sequence using discrete points approaching $y=e$.
+4. Draw a sketch of the function $f(x)=\frac{1}{x-2}$, showing both branches and the vertical asymptote $x=2$.
+5. Compare the numerical observations and sketches with the analytical limit results.
+6. Explain why a finite number of observations cannot prove the existence of a limit.
+
 ### Part 1. Sequence
 
-We calculate several values of the sequence:
+We choose the sequence
 
 $$
 a_n=\left(1+\frac{1}{n}\right)^n.
 $$
+
+We calculate several values:
 
 | $n$ | $a_n$ |
 |---|---:|
@@ -39,7 +50,7 @@ $$
 f(x)=\frac{1}{x-2}.
 $$
 
-We examine values approaching $x=2$ from the left and the right.
+We examine values approaching $x=2$ from both sides.
 
 **From the left:**
 
@@ -51,7 +62,7 @@ We examine values approaching $x=2$ from the left and the right.
 | 1.99 | -100 |
 | 1.999 | -1000 |
 
-The function decreases without bound.
+Thus,
 
 $$
 \lim_{x\to 2^-}\frac{1}{x-2}=-\infty.
@@ -67,7 +78,7 @@ $$
 | 2.01 | 100 |
 | 2.001 | 1000 |
 
-The function increases without bound.
+Thus,
 
 $$
 \lim_{x\to 2^+}\frac{1}{x-2}=+\infty.
@@ -76,8 +87,10 @@ $$
 Since the one-sided limits are different, the two-sided limit does not exist.
 
 $$
-\boxed{\lim_{x\to 2}\frac{1}{x-2}
-\text{ does not exist.}}
+\boxed{
+\lim_{x\to 2}\frac{1}{x-2}
+\text{ does not exist.}
+}
 $$
 
 The vertical asymptote is
@@ -88,27 +101,66 @@ $$
 
 ### Part 3. Sketches
 
-**Sequence:**
+**1. Sequence sketch**
 
-The sequence values approach $e\approx 2.71828$ as $n$ increases. A sketch would show discrete points getting closer to the horizontal line $y=e$.
+The discrete points approach the horizontal line $y=e$ as $n$ increases.
 
-**Function:**
+```text
+a_n
+3.0 |
+2.8 |                         - - - - y = e
+2.7 |              •    •  •
+2.6 |         •
+2.5 |      •
+2.4 |
+2.3 |   •
+2.2 |
+2.1 |
+2.0 | •
+    +-------------------------------- n
+      1  2  5  10       100  1000
+```
 
-The graph of $f(x)=\frac{1}{x-2}$ has two branches:
+**2. Function sketch**
 
-- For $x<2$, the graph is below the horizontal axis and approaches $-\infty$ near $x=2$.
-- For $x>2$, the graph is above the horizontal axis and approaches $+\infty$ near $x=2$.
+The graph has two branches separated by the vertical asymptote $x=2$.
 
-The vertical asymptote is $x=2$.
+```text
+                 y
+                 |
+       x < 2     |       x > 2
+                 |
+                 |       /
+                 |      /
+                 |     /
+-----------------+----|---------------- x
+                 |    x = 2
+                 |
+             \   |
+              \  |
+               \ |
+                \|
+```
+
+The left branch approaches $-\infty$ as $x$ approaches $2$ from the left. The right branch approaches $+\infty$ as $x$ approaches $2$ from the right.
+
+The horizontal asymptote is $y=0$.
 
 ### Part 4. Observation Versus Proof
 
-Numerical calculations and sketches help us understand the behavior of a sequence or function. However, they do not constitute a mathematical proof.
+The numerical calculations and sketches help us understand the behavior of the sequence and the function.
 
-A finite number of calculations can only show selected examples. They cannot establish what happens for every sufficiently large $n$ or for every value sufficiently close to a limit point.
+However, a finite number of calculations can only show selected examples. They cannot establish what happens for every sufficiently large $n$ or for every value sufficiently close to a limit point.
 
-The sequence limit is established by the classical limit definition of $e$. The function's one-sided limits are established by analyzing the sign and size of the denominator near $x=2$.
+For the sequence, the analytical result is
+
+$$
+\lim_{n\to\infty}
+\left(1+\frac{1}{n}\right)^n=e.
+$$
+
+For the function, analyzing the denominator $x-2$ shows that it is negative on the left of $2$ and positive on the right. Its absolute value approaches zero from both sides, giving the two different one-sided limits.
 
 ### Conclusion
 
-Observation helps us develop intuition, while mathematical reasoning establishes the result rigorously. Therefore, numerical tables and sketches are useful tools, but they cannot replace a mathematical proof.
+Numerical tables and sketches provide useful intuition about limits, but they cannot replace mathematical proof. Analytical reasoning is necessary to establish the behavior of a sequence or function rigorously.

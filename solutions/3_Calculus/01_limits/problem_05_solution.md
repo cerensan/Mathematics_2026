@@ -1,6 +1,6 @@
 ## Exercise 5. The Classical Limit Leading to the Number e
 
-We need to compute
+Compute the following limit. Calculate several terms for increasing values of $n$, compare the observed behavior with the value of the limit, and explain why a finite number of calculations does not constitute a mathematical proof.
 
 $$
 \lim_{n\to\infty}
@@ -40,4 +40,4 @@ $$
 
 ### Explanation
 
-The expression approaches the constant $e$ as $n$ becomes infinitely large. Calculating several values helps us observe this behavior, but numerical approximations alone do not constitute a mathematical proof. The result follows from the classical limit definition of $e$.s
+The expression approaches the constant $e$ as $n$ becomes infinitely large. Calculating several values helps us observe this behavior, but numerical approximations alone do not constitute a mathematical proof. A finite table only shows selected values and cannot prove the behavior for all sufficiently large $n$. The result follows from the classical limit definition of $e$.

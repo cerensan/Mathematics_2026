@@ -1,6 +1,6 @@
 ## Exercise 3. A Square Root and Removing an Indeterminate Form
 
-We need to compute
+Compute the following limit. Use the conjugate expression to remove the indeterminate form and explain why this method works.
 
 $$
 \lim_{n\to\infty}
@@ -70,4 +70,4 @@ $$
 
 ### Explanation
 
-The original expression has the indeterminate form $\infty-\infty$. Multiplying by the conjugate transforms the difference of square roots into a difference of squares. This allows us to simplify the expression and calculate the limit.
+The original expression has the indeterminate form $\infty-\infty$. Multiplying by the conjugate transforms the difference of square roots into a difference of squares. This allows us to simplify the expression and calculate the limit without the original indeterminate form.

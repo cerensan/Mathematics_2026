@@ -1,6 +1,6 @@
 ## Exercise 2. Different Growth Rates
 
-We need to compute the following limits:
+Compute the following limits. Compare the two cases and formulate a general observation about the degrees of the numerator and denominator polynomials.
 
 $$
 \lim_{n\to\infty}\frac{3n+1}{n^2+4}
