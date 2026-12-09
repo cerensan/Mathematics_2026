@@ -1,96 +1,278 @@
-## Exercise 10. Paraboloids
+# Exercise 10. Paraboloids
 
-We are asked to compare the surfaces:
+## Question
+
+Consider the following two surfaces:
+
+Surface 1:
 
 $$
 z=x^2+y^2
 $$
 
-and
+Surface 2:
 
 $$
 z=x^2-y^2
 $$
 
-### 1. First surface: $z=x^2+y^2$
+For EACH surface, complete the following tasks:
 
-**Cross-section when $x=0$:**
+1. Find and describe the cross-section when $x=0$.
+2. Find and describe the cross-section when $y=0$.
+3. Find and describe the horizontal cross-section when $z=c$, considering $c>0$, $c=0$, and $c<0$.
+4. Identify the type, vertex, and orientation of the surface.
+5. Draw a labelled qualitative sketch of each surface, showing its important features and cross-sections.
+6. Compare the shapes of the two surfaces.
+
+## Solution
+
+### 1. First surface: Elliptic paraboloid
+
+The first surface is:
 
 $$
-z=y^2
+z=x^2+y^2
+$$
+
+A. Cross-section when $x=0$
+
+Substitute $x=0$:
+
+$$
+z=0^2+y^2
+$$
+
+Therefore:
+
+$$
+\boxed{z=y^2}
 $$
 
 This is an upward-opening parabola in the yz-plane.
 
-**Cross-section when $y=0$:**
+B. Cross-section when $y=0$
+
+Substitute $y=0$:
 
 $$
-z=x^2
+z=x^2+0^2
+$$
+
+Therefore:
+
+$$
+\boxed{z=x^2}
 $$
 
 This is an upward-opening parabola in the xz-plane.
 
-**Cross-section when $z=c$:**
+C. Cross-section when $z=c$
+
+Substitute $z=c$:
 
 $$
-x^2+y^2=c
+c=x^2+y^2
 $$
 
-- If $c>0$, the cross-section is a circle with radius $\sqrt{c}$.
-- If $c=0$, the cross-section is a single point at the origin.
-- If $c<0$, there are no real points.
-
-**Shape:** This surface is an elliptic paraboloid. It opens upward and has its vertex at $(0,0,0)$.
-
-### 2. Second surface: $z=x^2-y^2$
-
-**Cross-section when $x=0$:**
+Therefore:
 
 $$
-z=-y^2
+\boxed{x^2+y^2=c}
+$$
+
+There are three cases:
+
+* If $c>0$, the cross-section is a circle with radius $\sqrt{c}$.
+* If $c=0$, the cross-section is a single point at the origin.
+* If $c<0$, there are no real points because the sum of two squares cannot be negative.
+
+D. Shape and orientation
+
+The surface is an elliptic paraboloid.
+
+Its vertex is:
+
+$$
+\boxed{V=(0,0,0)}
+$$
+
+It opens upward along the positive z-axis. Its vertical cross-sections are upward-opening parabolas, and its horizontal cross-sections are circles.
+
+E. Labelled qualitative sketch
+
+                    z
+                    ^
+                    |
+                    |       /\
+                    |      /  \
+                    |     /    \
+                    |    /      \
+                    |   /        \
+                    |  /          \
+                    | /            \
+                    |/______________\
+                   /                  \
+                  /                    \
+                 /______________________\
+                         V
+                      (0,0,0)
+              ELLIPTIC PARABOLOID
+                   Opens upward
+
+The vertex is at the origin. The surface rises in both the positive and negative x- and y-directions.
+
+### 2. Second surface: Hyperbolic paraboloid
+
+The second surface is:
+
+$$
+z=x^2-y^2
+$$
+
+A. Cross-section when $x=0$
+
+Substitute $x=0$:
+
+$$
+z=0^2-y^2
+$$
+
+Therefore:
+
+$$
+\boxed{z=-y^2}
 $$
 
 This is a downward-opening parabola in the yz-plane.
 
-**Cross-section when $y=0$:**
+B. Cross-section when $y=0$
+
+Substitute $y=0$:
 
 $$
-z=x^2
+z=x^2-0^2
+$$
+
+Therefore:
+
+$$
+\boxed{z=x^2}
 $$
 
 This is an upward-opening parabola in the xz-plane.
 
-**Cross-section when $z=c$:**
+C. Cross-section when $z=c$
+
+Substitute $z=c$:
+
+$$
+c=x^2-y^2
+$$
+
+Therefore:
+
+$$
+\boxed{x^2-y^2=c}
+$$
+
+There are three cases:
+
+If $c>0$:
 
 $$
 x^2-y^2=c
 $$
 
-- If $c>0$, the cross-section is a hyperbola opening along the x-direction.
-- If $c<0$, the cross-section is a hyperbola opening along the y-direction.
-- If $c=0$, the equation becomes:
+The cross-section is a hyperbola opening along the positive and negative x-directions.
+
+If $c<0$:
+
+$$
+y^2-x^2=-c
+$$
+
+The cross-section is a hyperbola opening along the positive and negative y-directions.
+
+If $c=0$:
 
 $$
 x^2-y^2=0
 $$
 
-which gives two intersecting lines:
+Factor the difference of squares:
 
 $$
-y=x \quad \text{and} \quad y=-x
+(x-y)(x+y)=0
 $$
 
-**Shape:** This surface is a hyperbolic paraboloid, also called a saddle surface.
+Therefore:
 
-### 3. Comparison and qualitative sketches
+$$
+\boxed{y=x\quad\text{or}\quad y=-x}
+$$
 
-The first surface has circular horizontal cross-sections and opens upward in all directions. It looks like a bowl.
+The cross-section consists of two intersecting lines.
 
-The second surface curves upward in the x-direction and downward in the y-direction. It has a saddle shape.
+D. Shape and orientation
 
-### Conclusion
+The surface is a hyperbolic paraboloid, also called a saddle surface.
 
-- $z=x^2+y^2$ is an elliptic paraboloid.
-- $z=x^2-y^2$ is a hyperbolic paraboloid.
+Its saddle point is:
 
-Their cross-sections show the main difference between the two surfaces.
+$$
+\boxed{S=(0,0,0)}
+$$
+
+The surface curves upward in the x-direction and downward in the y-direction.
+
+E. Labelled qualitative sketch
+
+                  z
+                  ^
+                  |
+        HIGH      |       HIGH
+             _____|_____
+          __/     |     \__
+        _/        |        \_
+       /          |          \
+------/-----------S-----------\------> x
+     /         (0,0,0)         \
+    /             |             \
+   /              |              \
+  LOW             |              LOW
+            HYPERBOLIC PARABOLOID
+                  Saddle shape
+
+The surface rises in the x-direction and falls in the y-direction. The origin is the saddle point.
+
+### 3. Comparison of the two surfaces
+
+Feature	First surface	Second surface
+Equation	$z=x^2+y^2$	$z=x^2-y^2$
+Surface type	Elliptic paraboloid	Hyperbolic paraboloid
+Shape	Bowl	Saddle
+Vertex / saddle point	$(0,0,0)$	$(0,0,0)$
+$x=0$ section	Upward parabola	Downward parabola
+$y=0$ section	Upward parabola	Upward parabola
+$z=c$ section	Circle, point, or empty	Hyperbola or two intersecting lines
+
+## Conclusion
+
+The first surface,
+
+$$
+\boxed{z=x^2+y^2}
+$$
+
+is an elliptic paraboloid. It opens upward and has circular horizontal cross-sections.
+
+The second surface,
+
+$$
+\boxed{z=x^2-y^2}
+$$
+
+is a hyperbolic paraboloid. It has a saddle shape, curving upward in the x-direction and downward in the y-direction.
+
+The cross-sections at $x=0$, $y=0$, and $z=c$ demonstrate the main differences between the two surfaces.

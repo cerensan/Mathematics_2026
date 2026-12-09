@@ -1,20 +1,69 @@
-## Exercise 15. Recognition and Sketch Without a Given Name
+# Exercise 15. Recognition and Sketch Without a Given Name
 
-We are given two equations.
+## Question
 
-### Part 1: Analyze the first equation
+We are given the following two equations:
+
+Equation 1:
 
 $$
 4x^2+9y^2-8x+36y+4=0
 $$
 
-### Step 1: Group the terms
+Equation 2:
+
+$$
+4x^2+y^2=z^2
+$$
+
+For the first equation:
+
+1. Convert the equation into canonical form.
+2. Identify the type of curve.
+3. Find its center and semiaxis lengths.
+4. Find its vertices and endpoints of the minor axis.
+5. Draw a labelled sketch with coordinate axes and scales.
+
+For the second equation:
+
+1. Examine the horizontal cross-sections when $z=c$.
+2. Examine the vertical cross-sections when $x=0$ and $y=0$.
+3. Identify the type of surface and its important features.
+4. Draw a labelled qualitative sketch showing the axis and the cross-sections.
+
+## Solution
+
+Part 1. Analyze the first equation
+
+The given equation is:
+
+$$
+4x^2+9y^2-8x+36y+4=0
+$$
+
+### 1. Group the terms
+
+Group the terms containing $x$ and $y$:
 
 $$
 4(x^2-2x)+9(y^2+4y)+4=0
 $$
 
-### Step 2: Complete the square
+### 2. Complete the square
+
+For the $x$-terms:
+
+$$
+x^2-2x=(x-1)^2-1
+$$
+
+For the $y$-terms:
+
+$$
+y^2+4y=(y+2)^2-4
+$$
+
+Substitute these expressions:
 
 $$
 4[(x-1)^2-1]+9[(y+2)^2-4]+4=0
@@ -32,45 +81,108 @@ $$
 4(x-1)^2+9(y+2)^2=36
 $$
 
-### Step 3: Write the canonical form
+### 3. Write the canonical form
 
 Divide both sides by 36:
 
 $$
-\frac{(x-1)^2}{9}+\frac{(y+2)^2}{4}=1
+\boxed{
+\frac{(x-1)^2}{9}+
+\frac{(y+2)^2}{4}=1
+}
 $$
 
-### Step 4: Find the important features
+This is the canonical form of an ellipse.
 
-Comparing with the standard ellipse equation, we get:
+### 4. Find the center and semiaxis lengths
 
-- Center: $C=(1,-2)$
-- Semiaxis along the x-axis: $a=3$
-- Semiaxis along the y-axis: $b=2$
-
-The main vertices are:
+Compare the equation with the standard form:
 
 $$
-(4,-2),\quad (-2,-2)
+\frac{(x-h)^2}{a^2}+
+\frac{(y-k)^2}{b^2}=1
 $$
 
-The endpoints of the minor axis are:
+We obtain:
+
+* Center: $C=(1,-2)$
+* Horizontal semiaxis: $a=\sqrt{9}=3$
+* Vertical semiaxis: $b=\sqrt{4}=2$
+
+Since $3>2$, the ellipse is stretched more along the x-axis.
+
+### 5. Find the vertices and endpoints of the minor axis
+
+The horizontal vertices are:
 
 $$
-(1,0),\quad (1,-4)
+(h+a,k)=(1+3,-2)=(4,-2)
 $$
 
-The equation represents an ellipse centered at $(1,-2)$, stretched more along the x-direction.
+$$
+(h-a,k)=(1-3,-2)=(-2,-2)
+$$
 
-### Part 2: Analyze the second equation
+Therefore:
+
+$$
+\boxed{(4,-2),\quad(-2,-2)}
+$$
+
+The endpoints of the vertical minor axis are:
+
+$$
+(h,k+b)=(1,-2+2)=(1,0)
+$$
+
+$$
+(h,k-b)=(1,-2-2)=(1,-4)
+$$
+
+Therefore:
+
+$$
+\boxed{(1,0),\quad(1,-4)}
+$$
+
+### 6. Labelled sketch of the ellipse
+
+The coordinate scales are:
+
+* x-axis: one unit per interval.
+* y-axis: one unit per interval.
+* Center: $(1,-2)$.
+* Horizontal vertices: $(-2,-2)$ and $(4,-2)$.
+* Vertical endpoints: $(1,0)$ and $(1,-4)$.
+
+                  y
+                  ^
+             0 ---+--- (1,0)
+                  |    *
+                  |  *   *
+                  | *     *
+                  |*       *
+     (-2,-2) -----*---C-----*----> x
+                  |  (1,-2) (4,-2)
+                  |*       *
+                  | *     *
+                  |  *   *
+            -4 ---+--- (1,-4)
+                  |
+
+The sketch represents a horizontally stretched ellipse centered at $(1,-2)$.
+
+## Part 2. Analyze the second equation
+
+The second equation is:
 
 $$
 4x^2+y^2=z^2
 $$
 
-We first examine its cross-sections.
+We examine its horizontal and vertical cross-sections before identifying the surface.
 
-### Step 1: Horizontal cross-sections $z=c$
+### 1. Horizontal cross-sections when $z=c$
 
 Substitute $z=c$:
 
@@ -78,70 +190,186 @@ $$
 4x^2+y^2=c^2
 $$
 
-For $c\neq 0$, divide by $c^2$:
+For $c\neq0$, divide both sides by $c^2$:
 
 $$
 \frac{x^2}{c^2/4}+\frac{y^2}{c^2}=1
 $$
 
-This is an ellipse with semiaxis lengths:
+This is an ellipse centered at the origin.
+
+Its semiaxis lengths are:
 
 $$
-a=\frac{|c|}{2}
+\boxed{a_x=\frac{|c|}{2}}
 $$
 
 $$
-b=|c|
+\boxed{a_y=|c|}
 $$
 
-When $c=0$, the cross-section is only the origin.
+For example:
+
+Horizontal plane	x-semiaxis	y-semiaxis
+$z=0$	0	0
+$z=2$	1	2
+$z=-2$	1	2
+$z=4$	2	4
+$z=-4$	2	4
+
+When $c=0$:
+
+$$
+4x^2+y^2=0
+$$
+
+This is possible only when:
+
+$$
+x=0,\quad y=0
+$$
+
+Therefore, the cross-section is a single point at the origin.
 
 As $|c|$ increases, both semiaxis lengths increase.
 
-### Step 2: Vertical cross-section when $x=0$
+### 2. Vertical cross-section when $x=0$
 
 Substitute $x=0$:
+
+$$
+4(0)^2+y^2=z^2
+$$
+
+Therefore:
 
 $$
 y^2=z^2
 $$
 
-Therefore:
+Taking square roots:
 
 $$
-y=z \quad \text{or} \quad y=-z
+\boxed{y=z\quad\text{or}\quad y=-z}
 $$
 
 These are two straight lines in the yz-plane.
 
-### Step 3: Vertical cross-section when $y=0$
+### 3. Vertical cross-section when $y=0$
 
 Substitute $y=0$:
+
+$$
+4x^2+0^2=z^2
+$$
+
+Therefore:
 
 $$
 4x^2=z^2
 $$
 
-Therefore:
+Taking square roots:
 
 $$
-z=2x \quad \text{or} \quad z=-2x
+\boxed{z=2x\quad\text{or}\quad z=-2x}
 $$
 
 These are two straight lines in the xz-plane.
 
-### Step 4: Recognize the surface and describe its sketch
+### 4. Identify the surface and its important features
 
-The horizontal cross-sections are ellipses whose sizes increase as we move away from the origin along the z-axis.
+The horizontal cross-sections are ellipses centered at the origin. Their sizes increase as $|z|$ increases.
 
-The vertical cross-sections through the z-axis are pairs of straight lines.
+The vertical cross-sections through the z-axis are pairs of intersecting straight lines.
 
-Therefore, the surface is an elliptical double cone with its vertex at the origin and its axis along the z-axis.
+Therefore, the surface is an elliptical double cone.
 
-Its cross-sections are narrower in the x-direction than in the y-direction.
+Its important features are:
 
-### Conclusion
+* Vertex: $(0,0,0)$
+* Axis: z-axis
+* Upper part: opens in the positive z-direction.
+* Lower part: opens in the negative z-direction.
+* Horizontal cross-sections: ellipses.
+* The x-direction is narrower than the y-direction.
 
-The first equation represents an ellipse centered at $(1,-2)$, with semiaxis lengths 3 and 2.
+### 5. Labelled qualitative sketch of the elliptical double cone
 
-The second equation represents an elliptical double cone with its vertex at the origin and its axis along the z-axis.
+The horizontal cross-sections have the following scales:
+
+* At $z=0$: both semiaxes are 0.
+* At $z=\pm2$: x-semiaxis is 1 and y-semiaxis is 2.
+* At $z=\pm4$: x-semiaxis is 2 and y-semiaxis is 4.
+
+                       z
+                       ^
+                       |
+                  z = 4
+                .-------.
+              /           \
+             /             \
+            /               \
+           /                 \
+          /                   \
+         /                     \
+        /                       \
+       /                         \
+      /                           \
+     /                             \
+    /                               \
+   /                                 \
+  /                                   \
+ /                                     \
+------------------- V --------------------> x
+                 (0,0,0)
+ \                                     /
+  \                                   /
+   \                                 /
+    \                               /
+     \                             /
+      \                           /
+       \                         /
+        \                       /
+         \                     /
+          \                   /
+           \                 /
+            \               /
+             \             /
+              \           /
+                '-------'
+                       |
+                       |
+                       v
+                       z
+
+The cone has two parts meeting at the origin. Its cross-sections become wider in both the positive and negative z-directions.
+
+## Conclusion
+
+The first equation:
+
+$$
+4x^2+9y^2-8x+36y+4=0
+$$
+
+represents an ellipse with canonical form:
+
+$$
+\boxed{
+\frac{(x-1)^2}{9}+
+\frac{(y+2)^2}{4}=1
+}
+$$
+
+Its center is $(1,-2)$, and its semiaxis lengths are 3 and 2.
+
+The second equation:
+
+$$
+4x^2+y^2=z^2
+$$
+
+represents an elliptical double cone with its vertex at $(0,0,0)$ and its axis along the z-axis.
+
+The first surface is a closed two-dimensional curve, while the second is a three-dimensional surface.

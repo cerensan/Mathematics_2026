@@ -8,7 +8,7 @@ $$
 \frac{x^2}{25}+\frac{y^2}{9}=1
 $$
 
-find the semiaxis lengths, the intercepts with the coordinate axes, and make a sketch. Explain along which axis the ellipse is more stretched and how this is visible in the equation.
+find the semiaxis lengths, the intercepts with the coordinate axes, and make a labelled sketch showing all four intercepts. Explain along which axis the ellipse is more stretched and how this is visible in the equation.
 
 ## Solution
 
@@ -40,6 +40,12 @@ The semiaxis lengths are:
 
 $$
 \boxed{a=5,\quad b=3}
+$$
+
+The center of the ellipse is:
+
+$$
+C=(0,0)
 $$
 
 ### 2. Finding the intercepts
@@ -84,7 +90,34 @@ $$
 (0,3),\quad(0,-3)
 $$
 
-### 3. Orientation of the ellipse
+All four intercepts are:
+
+$$
+\boxed{(5,0),\ (-5,0),\ (0,3),\ (0,-3)}
+$$
+
+### 3. Labelled sketch of the ellipse
+
+The ellipse is centered at the origin. Its horizontal semiaxis is 5, while its vertical semiaxis is 3.
+
+                       y
+                       |
+                    (0,3)
+                       *
+                 .-----------.
+              .'               '.
+            .'                   '.
+(-5,0) *---'----------C------------'---* (5,0)  x
+            '.        (0,0)       .'
+              '.               .'
+                 '-----------'
+                       *
+                    (0,-3)
+                       |
+
+The sketch shows the four intercepts and the center of the ellipse. The horizontal distance from the center to each x-intercept is 5 units, while the vertical distance to each y-intercept is 3 units.
+
+### 4. Orientation of the ellipse
 
 The ellipse is centered at the origin.
 
@@ -94,9 +127,7 @@ Since 5 is greater than 3, the ellipse is more stretched along the x-axis.
 
 This can be seen directly from the equation because the larger denominator, 25, is under $x^2$.
 
-For the sketch, mark the four intercepts and draw a smooth oval through them.
-
-### Conclusion
+## Conclusion
 
 The semiaxis lengths are:
 
@@ -110,4 +141,4 @@ $$
 \boxed{(\pm5,0),\quad(0,\pm3)}
 $$
 
-The ellipse is stretched horizontally along the x-axis.
+The ellipse is stretched horizontally along the x-axis. The labelled sketch shows its center and all four axis intercepts.

@@ -8,7 +8,7 @@ $$
 y^2=12x
 $$
 
-identify the vertex, axis of symmetry, and opening direction. Find points on the parabola for $x=3$ and use them to make a sketch.
+identify the vertex, axis of symmetry, and opening direction. Find points on the parabola for $x=3$ and use them to make a labelled sketch showing the vertex and the two calculated points.
 
 ## Solution
 
@@ -44,7 +44,7 @@ $$
 
 ### 2. Finding the opening direction
 
-Since the coefficient of x is positive, the parabola opens to the right.
+Since the coefficient of $x$ is positive, the parabola opens to the right.
 
 The parameter is positive:
 
@@ -76,18 +76,49 @@ $$
 \boxed{(3,6),\quad(3,-6)}
 $$
 
-### 4. Sketching the parabola
+### 4. Labelled sketch of the parabola
 
-To make the sketch:
+The parabola has its vertex at $(0,0)$ and opens to the right. It passes through the points $(3,6)$ and $(3,-6)$.
 
-- Mark the vertex at $(0,0)$.
-- Mark the points $(3,6)$ and $(3,-6)$.
-- Draw a smooth curve opening to the right.
-- Keep the curve symmetric about the x-axis.
+                    y
+                    |
+                    |                 *
+                    |              .'  (3,6)
+                    |           .'
+                    |        .'
+                    |     .'
+--------------------V------------------------> x
+                  (0,0)   \
+                    |      '.
+                    |         '.
+                    |            '.
+                    |               *
+                    |             (3,-6)
+                    |
 
-### Conclusion
+The sketch shows:
 
-The vertex is $(0,0)$, the axis of symmetry is the x-axis, and the parabola opens to the right.
+* The vertex at $(0,0)$.
+* The upper point at $(3,6)$.
+* The lower point at $(3,-6)$.
+* The parabola opening to the right.
+* Symmetry about the x-axis.
+
+## Conclusion
+
+The vertex is:
+
+$$
+\boxed{V=(0,0)}
+$$
+
+The axis of symmetry is:
+
+$$
+\boxed{y=0}
+$$
+
+The parabola opens to the right.
 
 The two points for $x=3$ are:
 
